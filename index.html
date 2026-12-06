@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mkd-gov-portal — 9th Grade Govt Job Portal</title>
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;background:#f4f6f8;color:#111}
+header{background:#0b5e3a;color:#fff;padding:18px 16px}header h1{margin:0;font-size:22px}header p{margin:4px 0 0;opacity:.9}
+nav{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid #ddd}
+nav button{padding:10px 14px;border:1px solid #0b5e3a;background:#fff;color:#0b5e3a;border-radius:8px;font-size:15px;cursor:pointer}
+nav button.active{background:#0b5e3a;color:#fff}
+main{max-width:960px;margin:0 auto;padding:16px}
+.card{background:#fff;border:1px solid #e0e0e0;border-radius:12px;padding:16px;margin:12px 0}
+h2{margin-top:0}.big{font-size:18px}.muted{color:#555}.warn{background:#fff3cd;border:1px solid #e6c200;border-radius:8px;padding:10px;margin:10px 0}
+.ok{background:#e6f4ea;border:1px solid #34a853;border-radius:8px;padding:10px;margin:10px 0}
+.job{border:1px solid #ddd;border-radius:10px;padding:12px;margin:10px 0;background:#fff}
+.job h3{margin:0 0 6px}.pill{display:inline-block;background:#eef;padding:2px 8px;border-radius:20px;font-size:13px;margin-right:4px}
+button.go{background:#0b5e3a;color:#fff;border:0;padding:10px 16px;border-radius:8px;font-size:15px;cursor:pointer;margin:4px 4px 4px 0}
+button.sec{background:#fff;border:1px solid #0b5e3a;color:#0b5e3a;padding:9px 14px;border-radius:8px;font-size:15px;cursor:pointer;margin:4px 4px 4px 0}
+input,select,textarea{width:100%;padding:10px;margin:6px 0;border:1px solid #bbb;border-radius:8px;font-size:15px}
+label{font-weight:600;font-size:14px}.opt{display:block;padding:10px;border:1px solid #ddd;border-radius:8px;margin:6px 0;cursor:pointer}
+.opt.correct{background:#d4edda}.opt.wrong{background:#f8d7da}.opt.sel{border-color:#0b5e3a}
+#timer{font-size:20px;font-weight:700}.done{color:green}.hidden{display:none}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #eee;padding:8px;text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+<header><h1>mkd-gov-portal</h1><p>9th Grade Govt Job — Dashboard, Apply Agent, MCQ Practice, NTRCA ICT Lecturer (452)</p></header>
+<nav id="tabs">
+<button data-tab="dashboard" class="active">Dashboard</button>
+<button data-tab="gov">Gov Jobs</button>
+<button data-tab="ntrca">NTRCA</button>
+<button data-tab="bank">Bank (আলাদা)</button>
+<button data-tab="prep">Exam Prep</button>
+<button data-tab="apply">Apply Agent</button>
+<button data-tab="vault">Profile Vault</button>
+</nav>
+<main>
+<section id="tab-dashboard">
+<div class="card"><h2>আজকের কাজ (Today)</h2><p class="big" id="todayTask">Loading…</p><p id="counts" class="muted"></p>
+<p><strong>60-day mission:</strong> 4 Dec 2026 – 2 Feb 2027 · <span id="countdown"></span></p>
+<p><strong>Main target:</strong> NSI Assistant Director — 158 posts, deadline <strong>23 Dec 2026, 8:00 PM</strong>, fee Tk 223 (Teletalk SMS 16222, 72h).</p>
+<div class="warn">⚠ Apply করার আগে official circular PDF-এ eligibility, fee ও deadline মিলিয়ে নাও। কোনো agent CAPTCHA solve করতে পারে না, আর fee SMS তোমাকেই দিতে হবে।</div></div>
+<div class="card"><h2>Next deadlines</h2><div id="deadlines"></div></div>
+</section>
+
+<section id="tab-gov" class="hidden"><div class="card"><h2>Gov Jobs — Grade 9</h2>
+<p><button class="sec" onclick="filterJobs('all')">All</button> <button class="sec" onclick="filterJobs('ad')">Assistant Director only</button> <button class="sec" onclick="filterJobs('open')">Open only</button></p>
+<div id="jobList"></div></div></section>
+
+<section id="tab-ntrca" class="hidden"><div class="card"><h2>NTRCA — ICT Lecturer (452)</h2>
+<p><strong>Status: Circular NOT published yet (as of 5 Dec 2026).</strong> Next exam will likely be called the 9th Teacher Recruitment Examination (formerly 19th Registration). Watch ntrca.gov.bd.</p>
+<p><strong>Pass করতে যা লাগবে:</strong> Preli 100 MCQ, pass 40 (+1 / −0.25) · Written 452: 100 marks, pass 40% — Programming 20 + Data Structures 20 + Database 20 = <strong>60 marks main</strong>, SE 10, Web 10, OS 10, Networking 10 · Viva 20.</p>
+<p><strong>Previous papers (link-out only, আসল প্রশ্ন):</strong></p>
+<ul>
+<li><a href="https://itjobbd.com/ntrca-ict-previous-questions" target="_blank" rel="noopener">IT Job BD — 18th Written 313 + 452, model answers সহ</a></li>
+<li><a href="https://ntrcainfo.botbd.app/ntrca/proshno-bank/ict" target="_blank" rel="noopener">NTRCA Info — 452 Written PDF: 18th, 16th, 15th; 313: 18th, 17th (আগের exam-এ code ছিল 431)</a></li>
+<li><a href="https://educationsinbd.com/ntrca-previous-question-pdf/" target="_blank" rel="noopener">EducationsInBD — 1st–18th Preli PDF hub (প্রতিটা Drive link check করে খুলবে)</a></li>
+<li><a href="https://mcqwizard.com/job-solution/ntrca-question-bank/" target="_blank" rel="noopener">MCQ Wizard — 6th–18th Preli, School/School-2/College</a></li>
+</ul>
+<p class="muted">সত্যি কথা: এক জায়গায় 1st–18th সবকিছুর complete free bank নেই, আর 1st–14th ICT Written free-তে কোথাও পাওয়া যায়নি।</p>
+<h3>NTRCA study plan (20 days)</h3><div id="ntrcaTasks"></div>
+<h3>ICT Written 452 — 4-week plan</h3><div id="writtenTasks"></div>
+</div></section>
+
+<section id="tab-bank" class="hidden"><div class="card"><h2>Bank — সম্পূর্ণ আলাদা (optional)</h2>
+<p class="muted">Bank exam Gov/NTRCA-র সঙ্গে মেশানো হয় না। Bank-এ খুব কম apply করা হবে।</p>
+<div id="bankJobs"></div><h3>Bank study plan (Track B)</h3><div id="bankTasks"></div></div></section>
+
+<section id="tab-prep" class="hidden">
+<div class="card"><h2>40-Day Study Plan (Gov)</h2><div id="planTasks"></div></div>
+<div class="card"><h2>MCQ Practice — Fixed bank: 40 sets × 20 = 800 + base</h2>
+<p class="muted">Set শেষ হলে নতুন set আসবে না — fixed bank, revise করো। ভুল উত্তর Revision list-এ যাবে (+1/+3/+7/+14/+30 দিন পর revise)।</p>
+<label>Set বাছো</label><select id="setSel"></select>
+<p>Timer: <span id="timer">10:00</span> <button class="go" onclick="startMCQ()">Start set</button> <button class="sec" onclick="showRevision()">Revision list (<span id="revCount">0</span>)</button></p>
+<div id="mcqBox"></div><div id="mcqScore"></div><div id="revBox"></div></div>
+</section>
+
+<section id="tab-apply" class="hidden"><div class="card"><h2>One-Click Apply Agent</h2>
+<p>Run চাপলে Profile Vault-এর matching data দিয়ে draft বানাবে। <strong>Agent করবে:</strong> নাম, বাবা-মা, DOB, mobile, email, ঠিকানা, SSC/HSC/BSc, quota, computer skill। <strong>তুমি নিজে করবে:</strong> CAPTCHA, photo, signature, NID — এগুলো agent ছোঁবে না।</p>
+<label>Post বাছো</label><select id="applySel"></select>
+<button class="go" onclick="runDraft()">▶ Run — draft বানাও</button>
+<div id="draftBox"></div>
+<div class="warn">এই site অন্য website-এর form-এ ঢুকে data বসাতে পারে না — draft টা copy করে Teletalk form-এ বসাতে হবে, তারপর CAPTCHA লিখে submit, আর 72 ঘণ্টার মধ্যে Teletalk SMS-এ fee দিতে হবে।</div>
+</div></section>
+
+<section id="tab-vault" class="hidden"><div class="card"><h2>Profile Vault — শুধু তোমার browser-এ</h2>
+<p class="muted">এখানে যা লিখবে তা শুধু এই browser-এর localStorage-এ থাকবে — কোনো server-এ বা GitHub-এ যাবে না। NID / জন্ম নিবন্ধন নম্বর এখানে লিখো না — submit-এর সময় নিজে টাইপ করবে।</p>
+<div id="vaultForm"></div>
+<button class="go" onclick="saveVault()">Save Profile Vault</button>
+<button class="sec" onclick="clearVault()">Clear all</button>
+<p id="vaultMsg"></p></div></section>
+</main>
+<script>
+let JOBS=[],MCQ=[],TASKS={};
+const $=id=>document.getElementById(id);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('mkd_'+k))??d}catch(e){return d}},set(k,v){localStorage.setItem('mkd_'+k,JSON.stringify(v))}};
+async function loadJSON(f){const r=await fetch(f);return r.json();}
+function daysLeft(d){return Math.ceil((new Date(d+'T23:59:59')-new Date())/86400000);}
+function showTab(name){document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));document.querySelectorAll('main>section').forEach(s=>s.classList.toggle('hidden',s.id!=='tab-'+name));}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+function jobCard(j){const dl=daysLeft(j.deadline);return `<div class="job"><h3>${j.title} — ${j.org}</h3><p><span class="pill">Grade ${j.grade}</span><span class="pill">${j.posts} posts</span><span class="pill">Deadline: ${j.deadline} (${dl<0?'closed':dl+' days left'})</span><span class="pill">${j.fee}</span><span class="pill">${j.salary}</span></p><p>${j.eligibility}</p><p>${j.verdict}</p><p><a href="${j.applyUrl}" target="_blank" rel="noopener">Apply site ↗</a> ${j.circularPdfUrl?`· <a href="${j.circularPdfUrl}" target="_blank" rel="noopener">Circular PDF ↗</a>`:''}</p><button class="go" onclick="goApply(${j.id})">▶ Run — Apply draft</button></div>`;}
+function renderJobs(f){let list=JOBS.filter(j=>j.category==='gov');if(f==='ad')list=list.filter(j=>/Assistant Director/i.test(j.title));if(f==='open')list=list.filter(j=>j.status==='open');$('jobList').innerHTML=list.map(jobCard).join('')||'<p>No jobs.</p>';}
+function filterJobs(f){renderJobs(f);}
+function goApply(id){showTab('apply');$('applySel').value=String(id);runDraft();}
+const VAULT_FIELDS=[['fullName','Full name (English)'],['fullNameBn','Full name (Bangla)'],['fatherName','Father name'],['motherName','Mother name'],['dob','Date of birth'],['mobile','Mobile'],['email','Email'],['presentAddress','Present address'],['permanentAddress','Permanent address'],['ssc','SSC — board, roll, result, year'],['hsc','HSC — board, roll, result, year'],['grad','Graduation — subject, university, result, year'],['masters','Masters — subject, university, result, year'],['quota','Quota'],['computerSkill','Computer skills (YES/NO)']];
+function renderVault(){const v=store.get('vault',{});$('vaultForm').innerHTML=VAULT_FIELDS.map(([k,l])=>`<label>${l}</label><input data-v="${k}" value="${(v[k]||'').replace(/"/g,'&quot;')}">`).join('');}
+function saveVault(){const v={};document.querySelectorAll('#vaultForm input').forEach(i=>v[i.dataset.v]=i.value.trim());store.set('vault',v);$('vaultMsg').textContent='Saved — শুধু এই browser-এ (localStorage)।';}
+function clearVault(){localStorage.removeItem('mkd_vault');renderVault();$('vaultMsg').textContent='Cleared.';}
+const MANUAL=['NID number','Birth Registration number','Passport number','Photo (300×300 px, under 100 KB)','Signature (300×80 px, under 60 KB)','CAPTCHA / verification code','Declaration checkbox','Fee payment (Teletalk SMS 16222, 72h)'];
+function runDraft(){const id=+$('applySel').value;const j=JOBS.find(x=>x.id===id);if(!j)return;const v=store.get('vault',{});const filled=VAULT_FIELDS.filter(([k])=>v[k]);const missing=VAULT_FIELDS.filter(([k])=>!v[k]);
+$('draftBox').innerHTML=`<div class="ok"><h3>Draft — ${j.title}, ${j.org}</h3><p>Deadline: ${j.deadline} · Fee: ${j.fee} · <a href="${j.applyUrl}" target="_blank" rel="noopener">Open apply site ↗</a></p>
+<h4>✓ Agent fill করবে (${filled.length})</h4><table>${filled.map(([k,l])=>`<tr><td>${l}</td><td>${v[k]}</td></tr>`).join('')}</table>
+${missing.length?`<h4>খালি আছে — Vault-এ বসাও (${missing.length})</h4><ul>${missing.map(([,l])=>`<li>${l}</li>`).join('')}</ul>`:''}
+<h4>✋ তুমি নিজে করবে (agent ছোঁবে না)</h4><ul>${MANUAL.map(m=>`<li>${m}</li>`).join('')}</ul></div>`;}
+function taskList(list,key){return list.map((t,i)=>{const done=store.get('done_'+key,[]).includes(i);return `<label class="opt"><input type="checkbox" ${done?'checked':''} onchange="toggleTask('${key}',${i},this.checked)"> <strong>Day ${t.day} · ${t.subject}:</strong> ${t.topic}</label>`}).join('');}
+function toggleTask(key,i,on){let d=store.get('done_'+key,[]);d=on?[...new Set([...d,i])]:d.filter(x=>x!==i);store.set('done_'+key,d);refreshCounts();}
+function refreshCounts(){const total=Object.values(TASKS).flat().length;const done=['general40','ntrca','bank','ntrca_written'].reduce((a,k)=>a+store.get('done_'+k,[]).length,0);$('counts').textContent=`Study tasks: ${done}/${total} done · MCQ sets: ${MCQ.length} · Jobs: ${JOBS.length}`;}
+let timerInt=null,curSet=null,curIdx=0,curScore=0,curWrong=[];
+function startMCQ(){const name=$('setSel').value;curSet=MCQ.find(s=>s.name===name);if(!curSet)return;curIdx=0;curScore=0;curWrong=[];$('mcqScore').textContent='';$('revBox').innerHTML='';let sec=600;clearInterval(timerInt);const tick=()=>{$('timer').textContent=String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0');if(sec--<=0){clearInterval(timerInt);finishMCQ(true);}};tick();timerInt=setInterval(tick,1000);showQ();}
+function showQ(){const q=curSet.questions[curIdx];$('mcqBox').innerHTML=`<h3>Q${curIdx+1}/${curSet.questions.length} — ${curSet.name}</h3><p class="big">${q.question}</p>${q.options.map((o,i)=>`<label class="opt" onclick="answer(${i},this)">${o}</label>`).join('')}`;}
+function answer(i,el){const q=curSet.questions[curIdx];const neg=curSet.name.startsWith('NTRCA')?-0.25:-0.5;const correct=i===q.correctIndex;if(correct)curScore+=1;else{curScore+=neg;curWrong.push(q.id);}document.querySelectorAll('#mcqBox .opt').forEach((o,idx)=>{o.classList.add(idx===q.correctIndex?'correct':(idx===i?'wrong':''));o.style.pointerEvents='none';});
+$('mcqBox').innerHTML+=`<div class="${correct?'ok':'warn'}">${correct?'✓ Correct!':`✗ Wrong — correct: ${q.options[q.correctIndex]}`}<br>${q.explanation||''}</div><button class="go" onclick="nextQ()">${curIdx+1<curSet.questions.length?'Next question →':'Finish set'}</button>`;}
+function nextQ(){curIdx++;if(curIdx<curSet.questions.length)showQ();else finishMCQ(false);}
+function finishMCQ(timeout){clearInterval(timerInt);const wrong=store.get('wrong',[]);const due=Date.now();curWrong.forEach(id=>{if(!wrong.find(w=>w.id===id))wrong.push({id,added:due,rev:[1,3,7,14,30]});});store.set('wrong',wrong);$('revCount').textContent=wrong.length;$('mcqBox').innerHTML='';$('mcqScore').innerHTML=`<div class="ok"><h3>Set finished ${timeout?'(time up)':''}</h3><p>Score: ${curScore} / ${curSet.questions.length} · Wrong: ${curWrong.length}</p><p>ভুলগুলো Revision list-এ গেল — +1/+3/+7/+14/+30 দিন পর revise করো।</p></div>`;}
+function showRevision(){const wrong=store.get('wrong',[]);const all=MCQ.flatMap(s=>s.questions);$('revBox').innerHTML=wrong.length?`<h3>Revision list (${wrong.length})</h3>`+wrong.map(w=>{const q=all.find(x=>x.id===w.id);return q?`<div class="job"><p>${q.question}</p><p class="muted">Answer: ${q.options[q.correctIndex]} — ${q.explanation||''}</p></div>`:''}).join(''):'<p>Revision list খালি — ভুল করলে এখানে আসবে।</p>';}
+async function init(){try{JOBS=(await loadJSON('jobs.json')).circulars;MCQ=(await loadJSON('mcq.json')).sets;TASKS=await loadJSON('tasks.json');
+$('setSel').innerHTML=MCQ.map(s=>`<option>${s.name}</option>`).join('');
+$('applySel').innerHTML=JOBS.map(j=>`<option value="${j.id}">${j.title} — ${j.org} (${j.deadline})</option>`).join('');
+$('deadlines').innerHTML=JOBS.filter(j=>j.status!=='closed').sort((a,b)=>a.deadline.localeCompare(b.deadline)).slice(0,6).map(j=>`<p><strong>${j.deadline}</strong> — ${j.title}, ${j.org} (${j.posts} posts)</p>`).join('');
+$('bankJobs').innerHTML=JOBS.filter(j=>j.category==='bank').map(jobCard).join('');
+$('planTasks').innerHTML=taskList(TASKS.plans.general40,'general40');
+$('ntrcaTasks').innerHTML=taskList(TASKS.plans.ntrca,'ntrca');
+$('writtenTasks').innerHTML=taskList(TASKS.plans.ntrca_written,'ntrca_written');
+$('bankTasks').innerHTML=taskList(TASKS.plans.bank,'bank');
+const next=TASKS.plans.general40[0];$('todayTask').textContent=`Day 1 · ${next.subject}: ${next.topic}`;
+$('countdown').textContent=Math.max(0,Math.ceil((new Date('2027-02-02')-new Date())/86400000))+' days left of the 60-day mission';
+$('revCount').textContent=store.get('wrong',[]).length;
+renderJobs('all');renderVault();refreshCounts();
+}catch(e){document.querySelector('main').insertAdjacentHTML('afterbegin','<div class="warn">Data load failed: '+e.message+' — jobs.json / mcq.json / tasks.json চেক করো।</div>');}}
+init();
+</script>
+</body>
+</html>
