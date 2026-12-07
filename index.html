@@ -41,6 +41,7 @@ table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #eee;pad
 <section id="tab-dashboard">
 <div class="card"><h2>আজকের কাজ (Today)</h2><p class="big" id="todayTask">Loading…</p><p id="counts" class="muted"></p>
 <p><strong>60-day mission:</strong> 4 Dec 2026 – 2 Feb 2027 · <span id="countdown"></span></p>
+<p class="muted">Jobs data: <span id="lastUpd"></span> · Auto-check প্রতি 3 ঘণ্টায় — <button class="sec" style="padding:6px 12px;font-size:15px" onclick="refreshJobs()">Refresh now</button></p>
 <p><strong>Main target:</strong> NSI Assistant Director — 158 posts, deadline <strong>23 Dec 2026, 8:00 PM</strong>, fee Tk 223 (Teletalk SMS 16222, 72h).</p>
 <div class="warn">⚠ Apply করার আগে official circular PDF-এ eligibility, fee ও deadline মিলিয়ে নাও। কোনো agent CAPTCHA solve করতে পারে না, আর fee SMS তোমাকেই দিতে হবে।</div></div>
 <div class="card"><h2>Next deadlines</h2><div id="deadlines"></div></div>
@@ -128,6 +129,7 @@ setTimeout(()=>{const n=$('mcqNav');if(n)n.scrollIntoView({behavior:'smooth',blo
 function nextQ(){curIdx++;if(curIdx<curSet.questions.length)showQ();else finishMCQ(false);}
 function finishMCQ(timeout){clearInterval(timerInt);$('mcqNav').innerHTML='';const wrong=store.get('wrong',[]);const due=Date.now();curWrong.forEach(id=>{if(!wrong.find(w=>w.id===id))wrong.push({id,added:due,rev:[1,3,7,14,30]});});store.set('wrong',wrong);$('revCount').textContent=wrong.length;$('mcqBox').innerHTML='';$('mcqScore').innerHTML=`<div class="ok"><h3>Set finished ${timeout?'(time up)':''}</h3><p>Score: ${curScore} / ${curSet.questions.length} · Wrong: ${curWrong.length}</p><p>ভুলগুলো Revision list-এ গেল — +1/+3/+7/+14/+30 দিন পর revise করো।</p></div>`;showRevision();}
 function showRevision(){const wrong=store.get('wrong',[]);const all=MCQ.flatMap(s=>s.questions);$('revBox').innerHTML=wrong.length?`<h3>Revision list (${wrong.length})</h3>`+wrong.map(w=>{const q=all.find(x=>x.id===w.id);return q?`<div class="job"><p>${q.question}</p><p class="muted">Answer: ${q.options[q.correctIndex]} — ${q.explanation||''}</p></div>`:''}).join(''):'<p>Revision list খালি — ভুল করলে এখানে আসবে।</p>';}
+async function refreshJobs(){try{const d=await loadJSON('jobs.json?'+Date.now());JOBS=d.circulars;$('applySel').innerHTML=JOBS.map(j=>`<option value="${j.id}">${j.title} — ${j.org} (${j.deadline})</option>`).join('');$('deadlines').innerHTML=[...new Map(JOBS.filter(j=>j.status!=='closed').sort((a,b)=>a.deadline.localeCompare(b.deadline)).map(j=>[j.deadline+'|'+j.title+'|'+j.org,j])).values()].slice(0,6).map(j=>`<p><strong>${j.deadline}</strong> — ${j.title}, ${j.org} (${j.posts} posts)</p>`).join('');$('bankJobs').innerHTML=JOBS.filter(j=>j.category==='bank').map(jobCard).join('');renderJobs('all');refreshCounts();$('lastUpd').textContent='updated '+new Date().toLocaleString('en-GB',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})+' · '+JOBS.length+' circulars';}catch(e){$('lastUpd').textContent='update failed — try Refresh again';}}
 async function init(){try{JOBS=(await loadJSON('jobs.json')).circulars;MCQ=(await loadJSON('mcq.json')).sets;TASKS=await loadJSON('tasks.json');
 $('setSel').innerHTML=MCQ.map(s=>`<option>${s.name}</option>`).join('');
 $('applySel').innerHTML=JOBS.map(j=>`<option value="${j.id}">${j.title} — ${j.org} (${j.deadline})</option>`).join('');
@@ -141,6 +143,8 @@ const next=TASKS.plans.general40[0];$('todayTask').textContent=`Day 1 · ${next.
 $('countdown').textContent=Math.max(0,Math.ceil((new Date('2027-02-02')-new Date())/86400000))+' days left of the 60-day mission';
 $('revCount').textContent=store.get('wrong',[]).length;
 renderJobs('all');renderVault();refreshCounts();
+$('lastUpd').textContent='data dated '+(await loadJSON('jobs.json')).generated+' · '+JOBS.length+' circulars';
+setInterval(refreshJobs, 3*60*60*1000); // auto-check every 3 hours while the page is open
 }catch(e){document.querySelector('main').insertAdjacentHTML('afterbegin','<div class="warn">Data load failed: '+e.message+' — jobs.json / mcq.json / tasks.json চেক করো।</div>');}}
 init();
 </script>
