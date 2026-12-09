@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 <title>mkd-gov-portal — 9th Grade Govt Job Portal</title>
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;background:#f4f6f8;color:#111;font-size:17px;line-height:1.55}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:"Hind Siliguri",system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;background:#f4f6f8;color:#111;font-size:17px;line-height:1.55}
 header{background:#0b5e3a;color:#fff;padding:20px 16px}header h1{margin:0;font-size:24px}header p{margin:4px 0 0;opacity:.9;font-size:16px}
 nav{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;background:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid #ddd}
 nav button{padding:12px 16px;border:1px solid #0b5e3a;background:#fff;color:#0b5e3a;border-radius:8px;font-size:16px;cursor:pointer}
@@ -23,6 +25,32 @@ input,select,textarea{width:100%;padding:10px;margin:6px 0;border:1px solid #bbb
 label{font-weight:600;font-size:14px}.opt{display:block;padding:10px;border:1px solid #ddd;border-radius:8px;margin:6px 0;cursor:pointer}
 .opt.correct{background:#d4edda}.opt.wrong{background:#f8d7da}.opt.sel{border-color:#0b5e3a}
 #timer{font-size:20px;font-weight:700}.done{color:green}.hidden{display:none}
+.setgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.setcard{background:#fff;border:1px solid #ddd;border-radius:10px;padding:12px;cursor:pointer;text-align:left;width:100%;font-size:16px}
+.setcard h4{margin:0 0 4px;font-size:16px}
+.setcard .note{font-size:14px;color:#555;margin:0 0 6px}
+.setcard .stats{font-size:14px;color:#333;margin:4px 0 0}
+.badge{font-size:14px;font-weight:700}
+.badge.done{color:#137333}.badge.doing{color:#8a6d00}.badge.start{color:#555}
+.bar{height:8px;background:#eee;border-radius:4px;overflow:hidden;margin:8px 0}.bar>i{display:block;height:100%;background:#0b5e3a}
+.stickystrip{position:sticky;top:56px;z-index:4;background:#e6f4ea;border:1px solid #34a853;border-radius:8px;padding:10px;margin:10px 0;font-size:16px}
+#runner{position:fixed;inset:0;background:#f4f6f8;z-index:50;overflow-y:auto;display:flex;flex-direction:column}
+#runner .rhead{position:sticky;top:0;background:#0b5e3a;color:#fff;padding:14px 16px;z-index:2}
+#runner .rhead h3{margin:0;font-size:18px}
+#runner .rhead p{margin:4px 0 0;font-size:14px;opacity:.92}
+#runner .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+#runner .chip{background:rgba(255,255,255,.16);border-radius:20px;padding:3px 10px;font-size:14px}
+#runner .rbody{padding:16px;max-width:720px;margin:0 auto;width:100%;flex:1}
+#runner .rbody .q{font-size:18px;font-weight:600}
+#runner .opt{font-size:16px}
+#runner .rfoot{position:sticky;bottom:0;background:#fff;border-top:1px solid #ddd;padding:12px 16px}
+#runner .rfoot button{width:100%;font-size:20px;padding:14px}
+#runner .rfoot .cap{text-align:center;font-size:14px;color:#555;margin:6px 0 0}
+.scoregrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.scoregrid div{background:#f4f6f8;border-radius:8px;padding:10px;text-align:center}
+.scoregrid b{font-size:20px;display:block}
+.bestrow{display:flex;justify-content:space-between;gap:8px;padding:10px;border:1px solid #ddd;border-radius:8px;margin:6px 0;cursor:pointer;background:#fff;font-size:16px}
+@media (max-width:600px){.stickystrip{top:0}}
 table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #eee;padding:8px;text-align:left;vertical-align:top}
 </style>
 </head>
@@ -68,6 +96,16 @@ table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #eee;pad
 <p class="muted">সত্যি কথা: এক জায়গায় 1st–18th সবকিছুর complete free bank নেই, আর 1st–14th ICT Written free-তে কোথাও পাওয়া যায়নি।</p>
 <h3>NTRCA study plan (20 days)</h3><div id="ntrcaTasks"></div>
 <h3>ICT Written 452 — 4-week plan</h3><div id="writtenTasks"></div>
+<h3>Best Topics — পড়লেই Common (College Preli)</h3>
+<p class="muted">সবচেয়ে বেশি repeat হওয়া topic আগে — একটা row-তে চাপ দিলে ওই topic-এর set খুলবে।</p>
+<div id="bestTopics"></div>
+<h3>MCQ Bank — College Preli Pass Track (675 প্রশ্ন, fixed bank)</h3>
+<div class="stickystrip" id="ntrcaStrip">Loading…</div>
+<div id="setCards"></div>
+<h3>Revision — ভুল প্রশ্নগুলো</h3>
+<p class="muted">ভুল উত্তর দিলেই এখানে জমবে — +1/+3/+7/+14/+30 দিন পর revise করো।</p>
+<div id="ntrcaRev"></div>
+<p class="muted">সব set শেষ হলে কী হবে: প্রতিটা set-এ ✓ Done badge আসবে, উপরের strip-এ গড় score আর দুর্বল topic দেখাবে — তারপর ভুলগুলো Revision থেকে আবার করো, আর Written 452-র দিকে যাও। নতুন set আসবে না — fixed bank, revise করো।</p>
 </div></section>
 
 <section id="tab-bank" class="hidden"><div class="card"><h2>Bank — সম্পূর্ণ আলাদা (optional)</h2>
@@ -75,12 +113,23 @@ table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #eee;pad
 <div id="bankJobs"></div><h3>Bank study plan (Track B)</h3><div id="bankTasks"></div></div></section>
 
 <section id="tab-prep" class="hidden">
+<p><button class="go" id="trackABtn" onclick="switchTrack('A')">Track A · Gov Grade 9 — Main</button> <button class="sec" id="trackBBtn" onclick="switchTrack('B')">Track B · Bank — Optional (আলাদা)</button></p>
+<div id="trackA">
 <div class="card"><h2>40-Day Study Plan (Gov)</h2><div id="planTasks"></div></div>
-<div class="card"><h2>MCQ Practice — College Preli Pass Track: 32 sets × 20 = 640 + Gov 8 sets × 20 = 160 (fixed bank 800 + base 53 = 853)</h2>
-<p class="muted">“NTRCA College Preli” setগুলোই তোমার General Part pass track — সবচেয়ে common topic আগে সাজানো। শুধু জানা প্রশ্ন দাগাও, আন্দাজে নয় (−0.25 কাটে); safe target 50+ সঠিক। Set শেষ হলে নতুন set আসবে না — fixed bank, revise করো। ভুল উত্তর Revision list-এ যাবে (+1/+3/+7/+14/+30 দিন পর revise)।</p>
-<label>Set বাছো</label><select id="setSel"></select>
-<p>Timer: <span id="timer">10:00</span> <button class="go" onclick="startMCQ()">Start set</button> <button class="sec" onclick="showRevision()">Revision list (<span id="revCount">0</span>)</button></p>
-<div id="mcqBox"><p class="muted">Set বাছো, তারপর “Start set” চাপো — তাহলে Q1 আসবে।</p></div><div id="mcqNav"></div><div id="mcqScore"></div><div id="revBox"></div></div>
+<div class="card"><h2>MCQ Practice · Timed Mock — Gov sets 33–40 (fixed bank)</h2>
+<p class="muted">Gov Grade 9-র 8 টা set (33–40) — একটা set বাছো, 10 মিনিট timer, নিচের list-এ একটা করে প্রশ্নের উত্তর দাও — উত্তর দিলেই সঠিক/ভুল দেখাবে। Gov-এ ভুলে <strong>−0.5</strong> কাটে। NTRCA College Preli setগুলো NTRCA tab-এ card আকারে আছে — এখানে নয়।</p>
+<label>Set বেছে নাও — fixed bank-এর Gov sets 33–40</label><select id="govSetSel" onchange="renderGovList()"></select>
+<p>Timer: <span id="timer">10:00</span> <button class="go" onclick="startGovTimer()">Timer শুরু</button> <span id="govScoreLine" class="big"></span></p>
+<div id="govList"></div>
+<p><button class="sec" onclick="showRevision()">Revision list (<span id="revCount">0</span>)</button></p>
+<div id="revBox"></div></div>
+</div>
+<div id="trackB" class="hidden">
+<div class="card"><h2>Bank study plan (Track B)</h2><div id="bankTasksB"></div></div>
+<div class="card"><h2>Bank MCQ — আলাদা track</h2>
+<p class="muted">Bank-এর প্রশ্ন আলাদা list-এ — Gov/NTRCA-র সঙ্গে মেশানো হয় না। ভুলে −0.5 কাটে।</p>
+<div id="bankList"></div></div>
+</div>
 </section>
 
 <section id="tab-apply" class="hidden"><div class="card"><h2>One-Click Apply Agent</h2>
@@ -98,6 +147,14 @@ table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #eee;pad
 <button class="sec" onclick="clearVault()">Clear all</button>
 <p id="vaultMsg"></p></div></section>
 </main>
+<div id="runner" class="hidden" role="dialog" aria-modal="true">
+<div class="rhead"><h3 id="runTitle"></h3><p id="runSub"></p>
+<div class="chips"><span class="chip" id="runCorrect">✓ সঠিক 0</span><span class="chip" id="runWrong">✗ ভুল 0</span><span class="chip" id="runScore">Score: 0</span><span class="chip" id="runAnswered">0/20 উত্তর দেওয়া হয়েছে</span></div>
+<div class="bar" style="background:rgba(255,255,255,.25)"><i id="runBar" style="width:0%;background:#fff"></i></div>
+<button class="sec" style="margin-top:8px;font-size:16px" onclick="closeRunner()">✕ বন্ধ</button></div>
+<div class="rbody" id="runBody"></div>
+<div class="rfoot"><button class="go" id="runNext" onclick="runnerNext()" disabled>Next · পরের প্রশ্ন →</button><p class="cap" id="runCap">আগে একটা option বেছে উত্তর দাও — তারপর Next খুলবে।</p></div>
+</div>
 <script>
 let JOBS=[],MCQ=[],TASKS={};
 const $=id=>document.getElementById(id);
@@ -123,19 +180,126 @@ ${missing.length?`<h4>খালি আছে — Vault-এ বসাও (${missi
 function taskList(list,key){return list.map((t,i)=>{const done=store.get('done_'+key,[]).includes(i);return `<label style="display:flex;align-items:flex-start;gap:8px;padding:10px;border:1px solid #ddd;border-radius:8px;margin:6px 0;cursor:pointer"><input type="checkbox" style="width:auto;margin:4px 0 0" ${done?'checked':''} onchange="toggleTask('${key}',${i},this.checked)"> <span><strong>Day ${t.day} · ${t.subject}:</strong> ${t.topic}</span></label>`}).join('');}
 function toggleTask(key,i,on){let d=store.get('done_'+key,[]);d=on?[...new Set([...d,i])]:d.filter(x=>x!==i);store.set('done_'+key,d);refreshCounts();}
 function refreshCounts(){const total=Object.values(TASKS).flat().length;const done=['general40','ntrca','bank','ntrca_written'].reduce((a,k)=>a+store.get('done_'+k,[]).length,0);$('counts').textContent=`Study tasks: ${done}/${total} done · MCQ sets: ${MCQ.length} · Jobs: ${JOBS.length}`;}
-let timerInt=null,curSet=null,curIdx=0,curScore=0,curWrong=[];
-function startMCQ(){const name=$('setSel').value;curSet=MCQ.find(s=>s.name===name);if(!curSet)return;curIdx=0;curScore=0;curWrong=[];$('mcqScore').textContent='';$('revBox').innerHTML='';$('mcqNav').innerHTML='';let sec=600;clearInterval(timerInt);const tick=()=>{$('timer').textContent=String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0');if(sec--<=0){clearInterval(timerInt);finishMCQ(true);}};tick();timerInt=setInterval(tick,1000);showQ();}
-function showQ(){const q=curSet.questions[curIdx];$('mcqNav').innerHTML='';$('mcqBox').innerHTML=`<h3>Q${curIdx+1}/${curSet.questions.length} — ${curSet.name}</h3><p class="big">${q.question}</p>${q.options.map((o,i)=>`<button class="opt" style="width:100%;text-align:left;background:#fff" onclick="answer(${i},this)">${o}</button>`).join('')}<div id="mcqFeedback"></div>`;}
-function answer(i,el){const q=curSet.questions[curIdx];const neg=curSet.name.startsWith('NTRCA')?-0.25:-0.5;const correct=i===q.correctIndex;if(correct)curScore+=1;else{curScore+=neg;if(!curWrong.includes(q.id))curWrong.push(q.id);const wrong=store.get('wrong',[]);if(!wrong.find(w=>w.id===q.id)){wrong.push({id:q.id,added:Date.now(),rev:[1,3,7,14,30]});store.set('wrong',wrong);}$('revCount').textContent=wrong.length;}document.querySelectorAll('#mcqBox .opt').forEach((o,idx)=>{const cls=idx===q.correctIndex?'correct':(idx===i?'wrong':'');if(cls)o.classList.add(cls);o.disabled=true;});
-$('mcqFeedback').innerHTML=`<div class="${correct?'ok':'warn'}">${correct?'✓ Correct!':`✗ Wrong — correct: ${q.options[q.correctIndex]}`}<br>${q.explanation||''}</div>`;
-$('mcqNav').innerHTML=`<button class="go" style="font-size:18px;padding:14px 26px" onclick="nextQ()">${curIdx+1<curSet.questions.length?'Next question →':'Finish set — score দেখো'}</button>`;
-setTimeout(()=>{const n=$('mcqNav');if(n)n.scrollIntoView({behavior:'smooth',block:'center'});},50);}
-function nextQ(){curIdx++;if(curIdx<curSet.questions.length)showQ();else finishMCQ(false);}
-function finishMCQ(timeout){clearInterval(timerInt);$('mcqNav').innerHTML='';const wrong=store.get('wrong',[]);const due=Date.now();curWrong.forEach(id=>{if(!wrong.find(w=>w.id===id))wrong.push({id,added:due,rev:[1,3,7,14,30]});});store.set('wrong',wrong);$('revCount').textContent=wrong.length;$('mcqBox').innerHTML='';$('mcqScore').innerHTML=`<div class="ok"><h3>Set finished ${timeout?'(time up)':''}</h3><p>Score: ${curScore} / ${curSet.questions.length} · Wrong: ${curWrong.length}</p><p>ভুলগুলো Revision list-এ গেল — +1/+3/+7/+14/+30 দিন পর revise করো।</p></div>`;showRevision();}
-function showRevision(){const wrong=store.get('wrong',[]);const all=MCQ.flatMap(s=>s.questions);$('revBox').innerHTML=wrong.length?`<h3>Revision list (${wrong.length})</h3>`+wrong.map(w=>{const q=all.find(x=>x.id===w.id);return q?`<div class="job"><p>${q.question}</p><p class="muted">Answer: ${q.options[q.correctIndex]} — ${q.explanation||''}</p></div>`:''}).join(''):'<p>Revision list খালি — ভুল করলে এখানে আসবে।</p>';}
+// ---------- NTRCA set cards + SetRunner (NTRCA tab) ----------
+function ntrcaSets(){return MCQ.filter(s=>s.name.startsWith('NTRCA'));}
+function setStats(){return store.get('setstats',{});}
+function saveSetStats(s){store.set('setstats',s);}
+function fmtNum(n){return Number(n.toFixed(2));}
+function cardBadge(st,total){if(!st||st.attempted===0)return '<span class="badge start">শুরু করো →</span>';if(st.attempted>=total)return '<span class="badge done">✓ Done</span>';return '<span class="badge doing">চলছে</span>';}
+function setTopic(s){return s.name.replace(/^NTRCA College Preli · /,'').replace(/^NTRCA · /,'');}
+function setSubject(s){const m=s.name.match(/NTRCA College Preli · (\w+)/);if(m)return m[1];const m2=s.name.match(/NTRCA · (\w+)/);return m2?m2[1]:'';}
+function renderSetCards(){
+  const groups=['Bangla','English','Math','GK'];
+  const stats=setStats();
+  $('setCards').innerHTML=groups.map(label=>{
+    const list=ntrcaSets().filter(s=>setSubject(s)===label);
+    return `<h3>${label} · ${list.length}টি set</h3><div class="setgrid">`+list.map(s=>{
+      const idx=MCQ.indexOf(s);
+      const st=stats[s.name]||{attempted:0,correct:0,wrong:0};
+      const total=s.questions.length;
+      const net=fmtNum(st.correct-0.25*st.wrong);
+      const pct=Math.round(100*st.attempted/total);
+      const mixed=s.name.startsWith('NTRCA · ');
+      return `<button class="setcard" id="card-${idx}" onclick="openRunnerByIdx(${idx})"><span style="float:right">${cardBadge(st,total)}</span><h4>${mixed?'Mixed Practice — সব topic মিলিয়ে':setTopic(s)}</h4><p class="note">${mixed?'Base set · ':''}${total}টি প্রশ্ন${mixed?'':' · প্রায় প্রতি paper-এই থাকে'}</p><div class="bar"><i style="width:${pct}%"></i></div><p class="stats">${st.attempted}/${total}টি করা হয়েছে · ✓ সঠিক ${st.correct} · ✗ ভুল ${st.wrong}${st.attempted?' · Score '+net:''}</p></button>`;
+    }).join('')+`</div>`;
+  }).join('');
+  renderStrip();
+}
+function renderStrip(){
+  const stats=setStats();const sets=ntrcaSets();
+  let done=0,asked=0,totalQ=0,bestSum=0,bestN=0,weak=null;
+  sets.forEach(s=>{const st=stats[s.name];totalQ+=s.questions.length;if(st){asked+=st.attempted;if(st.attempted>=s.questions.length)done++;if(st.best!=null){bestSum+=st.best;bestN++;}if(st.attempted>0){const rate=st.correct/st.attempted;if(!weak||rate<weak.rate)weak={name:setTopic(s),rate};}}});
+  const avg=bestN?Math.round(bestSum/bestN):0;
+  $('ntrcaStrip').innerHTML=`📊 Progress: ${done}/${sets.length} set Done · ${asked}/${totalQ} প্রশ্ন করা হয়েছে · গড় score (সর্বশেষ চেষ্টা): ${avg}/100 · Pass 40${weak?` · দুর্বল topic: ${weak.name} (সঠিক ${Math.round(weak.rate*100)}%)`:''}`;
+}
+function renderBestTopics(){
+  const topicSets=MCQ.filter(s=>s.name.startsWith('NTRCA College Preli'));
+  $('bestTopics').innerHTML=topicSets.map((s,i)=>`<div class="bestrow" onclick="jumpToCard(${MCQ.indexOf(s)})"><span>${i+1}. ${setTopic(s)}</span><span class="muted">${s.questions.length} প্রশ্ন →</span></div>`).join('');
+}
+function jumpToCard(idx){const el=document.getElementById('card-'+idx);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.style.outline='3px solid #0b5e3a';setTimeout(()=>el.style.outline='',1200);}}
+// ---------- SetRunner ----------
+let runSet=null,runIdx=0,runCorrect=0,runWrong=0,runAnswered=new Set();
+function openRunnerByIdx(idx){openRunner(MCQ[idx].name);}
+function openRunner(name){runSet=MCQ.find(s=>s.name===name);if(!runSet)return;runIdx=0;runCorrect=0;runWrong=0;runAnswered=new Set();$('runner').classList.remove('hidden');document.body.style.overflow='hidden';showRunQ();}
+function closeRunner(){$('runner').classList.add('hidden');document.body.style.overflow='';renderSetCards();renderStrip();}
+function showRunQ(){
+  const q=runSet.questions[runIdx];const total=runSet.questions.length;
+  $('runTitle').textContent=setTopic(runSet);
+  $('runSub').textContent=`প্রশ্ন ${runIdx+1} / ${total} · সঠিক +1 · ভুল −0.25 · Pass 40`;
+  $('runCorrect').textContent='✓ সঠিক '+runCorrect;
+  $('runWrong').textContent='✗ ভুল '+runWrong;
+  $('runScore').textContent='Score: '+fmtNum(runCorrect-0.25*runWrong);
+  $('runAnswered').textContent=runAnswered.size+'/'+total+' উত্তর দেওয়া হয়েছে';
+  $('runBar').style.width=Math.round(100*runAnswered.size/total)+'%';
+  $('runNext').disabled=true;
+  $('runNext').textContent=runIdx+1<total?'Next · পরের প্রশ্ন →':'🏁 শেষ — Result দেখো';
+  $('runCap').textContent='আগে একটা option বেছে উত্তর দাও — তারপর Next খুলবে।';
+  $('runBody').innerHTML=`<p class="q">Q${runIdx+1}. ${q.question}</p>${q.options.map((o,i)=>`<button class="opt" style="width:100%;text-align:left;background:#fff" onclick="runnerAnswer(${i},this)">${o}</button>`).join('')}<div id="runFeedback"></div>`;
+}
+function runnerAnswer(i,el){
+  const q=runSet.questions[runIdx];const correct=i===q.correctIndex;
+  if(correct)runCorrect++;else{runWrong++;const wrong=store.get('wrong',[]);if(!wrong.find(w=>w.id===q.id)){wrong.push({id:q.id,added:Date.now(),rev:[1,3,7,14,30]});store.set('wrong',wrong);}const rc=$('revCount');if(rc)rc.textContent=wrong.length;}
+  runAnswered.add(q.id);
+  const stats=setStats();const st=stats[runSet.name]||{attempted:0,correct:0,wrong:0};st.attempted=runAnswered.size;st.correct=runCorrect;st.wrong=runWrong;stats[runSet.name]=st;saveSetStats(stats);
+  document.querySelectorAll('#runBody .opt').forEach((o,idx)=>{const cls=idx===q.correctIndex?'correct':(idx===i?'wrong':'');if(cls)o.classList.add(cls);o.disabled=true;});
+  $('runFeedback').innerHTML=`<div class="${correct?'ok':'warn'}">${correct?'✓ Correct!':`✗ Wrong — correct: ${q.options[q.correctIndex]}`}<br>${q.explanation||''}</div>`;
+  $('runCorrect').textContent='✓ সঠিক '+runCorrect;
+  $('runWrong').textContent='✗ ভুল '+runWrong;
+  $('runScore').textContent='Score: '+fmtNum(runCorrect-0.25*runWrong);
+  $('runAnswered').textContent=runAnswered.size+'/'+runSet.questions.length+' উত্তর দেওয়া হয়েছে';
+  $('runBar').style.width=Math.round(100*runAnswered.size/runSet.questions.length)+'%';
+  $('runNext').disabled=false;$('runCap').textContent='';
+}
+function runnerNext(){runIdx++;if(runIdx<runSet.questions.length)showRunQ();else runnerFinish();}
+function runnerFinish(){
+  const total=runSet.questions.length;const net=fmtNum(runCorrect-0.25*runWrong);
+  const scaled=Math.round(net/total*100);const pass=scaled>=40;
+  const stats=setStats();const st=stats[runSet.name]||{attempted:0,correct:0,wrong:0};
+  st.attempted=total;st.correct=runCorrect;st.wrong=runWrong;st.best=st.best==null?scaled:Math.max(st.best,scaled);stats[runSet.name]=st;saveSetStats(stats);
+  $('runTitle').textContent=runSet.name;
+  $('runSub').textContent='Set শেষ — Result';
+  $('runBody').innerHTML=`<div class="ok" style="text-align:center"><h3 style="font-size:24px;margin:0 0 8px">${pass?'🎉 এই set-এ PASS হতো!':'💪 এবার PASS হয়নি — আবার চেষ্টা করো'}</h3>
+  <p class="big">Scaled score: <strong>${scaled}/100</strong> · Pass 40</p>
+  <div class="scoregrid"><div>মোট প্রশ্ন<b>${total}</b></div><div>উত্তর দিয়েছ<b>${runAnswered.size}</b></div><div>✓ সঠিক<b>${runCorrect}</b></div><div>✗ ভুল<b>${runWrong}</b></div><div>কাটা গেছে<b>−${fmtNum(0.25*runWrong)}</b></div><div>Net Score<b>${net} / ${total}</b></div></div>
+  <p>ভুল প্রশ্নগুলো ❌ Revision List-এ গেল — এই set এখন ✓ Done, +1 দিন পর থেকে revise করো।</p>
+  <p><button class="go" onclick="openRunnerByIdx(${MCQ.indexOf(runSet)})">🔁 আবার এই set practice করো</button> <button class="sec" onclick="closeRunner()">Set List-এ ফিরে যাও →</button></p></div>`;
+  $('runNext').disabled=true;$('runNext').textContent='Set শেষ';$('runCap').textContent='';
+  renderNtrcaRev();
+}
+// ---------- Exam Prep: Track A/B + Gov long list (−0.5) ----------
+let govTimer=null,govSec=600;
+function switchTrack(t){$('trackA').classList.toggle('hidden',t!=='A');$('trackB').classList.toggle('hidden',t!=='B');$('trackABtn').className=t==='A'?'go':'sec';$('trackBBtn').className=t==='B'?'go':'sec';if(t==='B')renderBankList();}
+function govSets(){return MCQ.filter(s=>s.name.startsWith('Gov · '));}
+function renderGovList(){
+  const name=$('govSetSel').value;const s=MCQ.find(x=>x.name===name);if(!s)return;
+  $('govList').innerHTML=`<h3>${s.name} — ${s.questions.length} প্রশ্ন</h3>`+s.questions.map((q,qi)=>`<div class="job" id="gq-${q.id}"><p><strong>Q${qi+1}.</strong> ${q.question}</p>${q.options.map((o,i)=>`<button class="opt" style="width:100%;text-align:left;background:#fff" onclick="govAnswer(${q.id},${i},this)">${o}</button>`).join('')}<div class="gqfb"></div></div>`).join('');
+  updateGovScore();
+}
+function govAnswer(qid,i,el){
+  const q=MCQ.flatMap(s=>s.questions).find(x=>x.id===qid);if(!q)return;
+  const box=document.getElementById('gq-'+qid)||document.getElementById('bq-'+qid);if(!box||box.dataset.done)return;box.dataset.done='1';
+  const correct=i===q.correctIndex;
+  if(!correct){const wrong=store.get('wrong',[]);if(!wrong.find(w=>w.id===qid)){wrong.push({id:qid,added:Date.now(),rev:[1,3,7,14,30]});store.set('wrong',wrong);}const rc=$('revCount');if(rc)rc.textContent=wrong.length;}
+  box.querySelectorAll('.opt').forEach((o,idx)=>{const cls=idx===q.correctIndex?'correct':(idx===i?'wrong':'');if(cls)o.classList.add(cls);o.disabled=true;});
+  box.querySelector('.gqfb').innerHTML=`<div class="${correct?'ok':'warn'}">${correct?'✓ Correct!':`✗ Wrong — correct: ${q.options[q.correctIndex]}`}<br>${q.explanation||''}</div>`;
+  updateGovScore();
+}
+function updateGovScore(){
+  let c=0,w=0;document.querySelectorAll('#govList .job').forEach(b=>{if(!b.dataset.done)return;if(b.querySelector('.opt.wrong'))w++;else if(b.querySelector('.opt.correct'))c++;});
+  const net=fmtNum(c-0.5*w);
+  $('govScoreLine').textContent=`Score: ${net} · ✓ ${c} · ✗ ${w}`;
+}
+function startGovTimer(){govSec=600;clearInterval(govTimer);const tick=()=>{$('timer').textContent=String(Math.floor(govSec/60)).padStart(2,'0')+':'+String(govSec%60).padStart(2,'0');if(govSec--<=0){clearInterval(govTimer);}};tick();govTimer=setInterval(tick,1000);}
+function renderBankList(){
+  const qs=MCQ.filter(s=>s.name.startsWith('Bank · ')).flatMap(s=>s.questions);
+  $('bankList').innerHTML=qs.length?qs.map((q,qi)=>`<div class="job" id="bq-${q.id}"><p><strong>Q${qi+1}.</strong> ${q.question}</p>${q.options.map((o,i)=>`<button class="opt" style="width:100%;text-align:left;background:#fff" onclick="govAnswer(${q.id},${i},this)">${o}</button>`).join('')}<div class="gqfb"></div></div>`).join(''):'<p>Bank MCQ এখনো নেই।</p>';
+}
+function showRevision(){const wrong=store.get('wrong',[]);const all=MCQ.flatMap(s=>s.questions);const html=wrong.length?`<h3>Revision list (${wrong.length})</h3>`+wrong.map(w=>{const q=all.find(x=>x.id===w.id);return q?`<div class="job"><p>${q.question}</p><p class="muted">Answer: ${q.options[q.correctIndex]} — ${q.explanation||''}</p></div>`:''}).join(''):'<p>Revision list খালি — ভুল করলে এখানে আসবে।</p>';const rb=$('revBox');if(rb)rb.innerHTML=html;renderNtrcaRev();}
+function renderNtrcaRev(){const el=$('ntrcaRev');if(!el)return;const wrong=store.get('wrong',[]);const all=MCQ.flatMap(s=>s.questions);el.innerHTML=wrong.length?`<p><strong>Revision list (${wrong.length})</strong></p>`+wrong.map(w=>{const q=all.find(x=>x.id===w.id);return q?`<div class="job"><p>${q.question}</p><p class="muted">Answer: ${q.options[q.correctIndex]} — ${q.explanation||''}</p></div>`:''}).join(''):'<p>Revision list খালি — ভুল করলে এখানে আসবে।</p>';}
 async function refreshJobs(){try{const d=await loadJSON('jobs.json?'+Date.now());JOBS=d.circulars;$('applySel').innerHTML=JOBS.map(j=>`<option value="${j.id}">${j.title} — ${j.org} (${j.deadline})</option>`).join('');$('deadlines').innerHTML=[...new Map(JOBS.filter(j=>j.status!=='closed').sort((a,b)=>a.deadline.localeCompare(b.deadline)).map(j=>[j.deadline+'|'+j.title+'|'+j.org,j])).values()].slice(0,6).map(j=>`<p><strong>${j.deadline}</strong> — ${j.title}, ${j.org} (${j.posts} posts)</p>`).join('');$('bankJobs').innerHTML=JOBS.filter(j=>j.category==='bank').map(jobCard).join('');renderJobs('all');refreshCounts();$('lastUpd').textContent='updated '+new Date().toLocaleString('en-GB',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'})+' · '+JOBS.length+' circulars';}catch(e){$('lastUpd').textContent='update failed — try Refresh again';}}
 async function init(){try{JOBS=(await loadJSON('jobs.json')).circulars;MCQ=(await loadJSON('mcq.json')).sets;TASKS=await loadJSON('tasks.json');
-$('setSel').innerHTML=MCQ.map(s=>`<option>${s.name}</option>`).join('');
+$('govSetSel').innerHTML=MCQ.filter(s=>s.name.startsWith('Gov · ')).map((s,i)=>`<option value="${s.name}">Set ${33+i} — ${s.name.replace(/^Gov · /,'')}</option>`).join('');
+renderGovList();renderSetCards();renderBestTopics();renderNtrcaRev();
 $('applySel').innerHTML=JOBS.map(j=>`<option value="${j.id}">${j.title} — ${j.org} (${j.deadline})</option>`).join('');
 $('deadlines').innerHTML=[...new Map(JOBS.filter(j=>j.status!=='closed').sort((a,b)=>a.deadline.localeCompare(b.deadline)).map(j=>[j.deadline+'|'+j.title+'|'+j.org,j])).values()].slice(0,6).map(j=>`<p><strong>${j.deadline}</strong> — ${j.title}, ${j.org} (${j.posts} posts)</p>`).join('');
 $('bankJobs').innerHTML=JOBS.filter(j=>j.category==='bank').map(jobCard).join('');
@@ -143,6 +307,7 @@ $('planTasks').innerHTML=taskList(TASKS.plans.general40,'general40');
 $('ntrcaTasks').innerHTML=taskList(TASKS.plans.ntrca,'ntrca');
 $('writtenTasks').innerHTML=taskList(TASKS.plans.ntrca_written,'ntrca_written');
 $('bankTasks').innerHTML=taskList(TASKS.plans.bank,'bank');
+$('bankTasksB').innerHTML=taskList(TASKS.plans.bank,'bank');
 const next=TASKS.plans.general40[0];$('todayTask').textContent=`Day 1 · ${next.subject}: ${next.topic}`;
 $('countdown').textContent=Math.max(0,Math.ceil((new Date('2027-02-02')-new Date())/86400000))+' days left of the 60-day mission';
 $('revCount').textContent=store.get('wrong',[]).length;
