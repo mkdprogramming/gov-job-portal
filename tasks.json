@@ -1,1 +1,553 @@
-{"generated":"2026-12-06","plans":{"bank":[{"day":1,"subject":"Pattern","topic":"Bank Preli pattern বোঝো: 100 MCQ / 1h (Bangla, English, Math, GK, ICT) → Written 200 → Viva 25 (BB AD)"},{"day":2,"subject":"Math","topic":"Percentage, profit-loss, ratio — bank-style speed math"},{"day":3,"subject":"Math","topic":"Time & work, simple/compound interest, averages — shortcut methods"},{"day":4,"subject":"English","topic":"Vocabulary (synonym/antonym), idioms & phrases, error detection"},{"day":5,"subject":"English","topic":"Comprehension + sentence correction — previous bank questions"},{"day":6,"subject":"Bangla","topic":"ব্যাকরণ + সাহিত্য — previous bank questions থেকে"},{"day":7,"subject":"GK & ICT","topic":"Bangladesh Bank, economy, budget, banking terms + ICT basics"},{"day":8,"subject":"Mock","topic":"Bank preli timed set — 100 Qs pattern, -0.25 discipline"},{"day":9,"subject":"Written","topic":"Written practice: essay, translation, written math"},{"day":10,"subject":"Revision","topic":"Mistake log review + formula rapid revision"}],"general40":[{"day":1,"subject":"Full Mock","topic":"Full timed diagnostic — 200 Qs (BCS) / 100 Qs (non-cadre); log score"},{"day":2,"subject":"Analysis","topic":"Weak-subject list তৈরি করো; mistake log খোলো"},{"day":3,"subject":"Setup","topic":"Syllabus PDF download, newspaper routine, current affairs notes"},{"day":4,"subject":"Bangla","topic":"সন্ধি, সমাস, কারক — past papers"},{"day":5,"subject":"Bangla","topic":"বানান, বাগধারা, এক কথায় প্রকাশ"},{"day":6,"subject":"Bangla Literature","topic":"লেখক-গ্রন্থ তালিকা, যুগ বিভাগ"},{"day":7,"subject":"English","topic":"Tense, subject-verb agreement, right form of verbs"},{"day":8,"subject":"English","topic":"Preposition, narration, transformation + 10 words/day"},{"day":9,"subject":"English Literature","topic":"Authors, periods, famous quotes"},{"day":10,"subject":"Mixed","topic":"Bangla+English timed set (60 Qs)"},{"day":11,"subject":"Bangla","topic":"Written practice: ভাবসম্প্রসারণ, সারাংশ"},{"day":12,"subject":"English","topic":"Written: summary, essay outline, translation"},{"day":13,"subject":"Math","topic":"Percentage, profit-loss, ratio"},{"day":14,"subject":"Math","topic":"Time & work, averages, interest"},{"day":15,"subject":"Math","topic":"Algebra + geometry basics; written শুরু (Day 15 থেকে)"},{"day":16,"subject":"Mental Ability","topic":"Series, analogy, coding, direction"},{"day":17,"subject":"GK Bangladesh","topic":"Constitution — parts, articles, amendments"},{"day":18,"subject":"GK Bangladesh","topic":"Liberation War, economy, institutions"},{"day":19,"subject":"GK International","topic":"UN, treaties, organisations, current events"},{"day":20,"subject":"Mixed","topic":"Math+GK timed set"},{"day":21,"subject":"Revision","topic":"Week revision + mistake log review"},{"day":22,"subject":"Science","topic":"Physics/chemistry basics (Class 6–10 board books)"},{"day":23,"subject":"Science","topic":"Biology, everyday science"},{"day":24,"subject":"ICT","topic":"Computer fundamentals, internet, e-governance"},{"day":25,"subject":"Ethics","topic":"Ethics, values, good governance"},{"day":26,"subject":"Geography","topic":"Geography, environment, disaster management"},{"day":27,"subject":"Mixed","topic":"Science+ICT timed set"},{"day":28,"subject":"Revision","topic":"Phase revision + weak chapters"},{"day":29,"subject":"Mock","topic":"Full mock 1 — timed, -0.5 discipline, no blind guessing"},{"day":30,"subject":"Analysis","topic":"Mock 1 analysis — mistake log update"},{"day":31,"subject":"Mock","topic":"Full mock 2"},{"day":32,"subject":"Analysis","topic":"Mock 2 analysis + weak chapter drill"},{"day":33,"subject":"Mock","topic":"Full mock 3"},{"day":34,"subject":"Analysis","topic":"Mock 3 analysis"},{"day":35,"subject":"Mock","topic":"Full mock 4"},{"day":36,"subject":"Analysis","topic":"Mock 4 analysis + skipping strategy"},{"day":37,"subject":"Revision","topic":"Mistake log only — rapid revision"},{"day":38,"subject":"Mock","topic":"Last full mock"},{"day":39,"subject":"Revision","topic":"Formula / vocab / constitution rapid revision"},{"day":40,"subject":"Exam Ready","topic":"Light revision + admit card & document check"}],"ntrca":[{"day":1,"subject":"Bangla","topic":"NTRCA syllabus দেখো — Preli 100, pass 40, -0.25; subject-wise plan"},{"day":2,"subject":"English","topic":"Grammar basics + past NTRCA questions"},{"day":3,"subject":"Math","topic":"Arithmetic foundations"},{"day":4,"subject":"GK","topic":"Bangladesh + international GK"},{"day":5,"subject":"Subject","topic":"নিজের বিষয়ের written প্রস্তুতি শুরু"},{"day":6,"subject":"Bangla","topic":"সন্ধি + কারক-বিভক্তি — 18th pattern drill (সবচেয়ে বেশি repeat হওয়া topic)"},{"day":7,"subject":"Bangla","topic":"সমাস + প্রকৃতি-প্রত্যয় — previous pattern practice"},{"day":8,"subject":"Bangla","topic":"সমার্থক/বিপরীতার্থক, এক কথায় প্রকাশ, শুদ্ধ বানান, বাগধারা"},{"day":9,"subject":"English","topic":"Right form of verbs + conditionals (If I had…, It is high time…)"},{"day":10,"subject":"English","topic":"Voice + narration — transformation drill"},{"day":11,"subject":"English","topic":"Preposition, synonym/antonym, idioms & phrases"},{"day":12,"subject":"Math","topic":"Average & age problems + LCM/HCF (bells-together type)"},{"day":13,"subject":"Math","topic":"Work & time + percentage, profit–loss, simple interest"},{"day":14,"subject":"Math","topic":"Ratio, algebraic identities, factorisation + triangle/circle area"},{"day":15,"subject":"GK","topic":"Liberation War + Constitution — sectors, Mujibnagar, key articles"},{"day":16,"subject":"GK","topic":"UN agency HQs, SAARC + science/ICT (RAM/ROM, GIS, SMS)"},{"day":17,"subject":"ICT Written · 452","topic":"Programming + Data Structures & Algorithms — 18th paper (13 Jul 2024) syllabus areas"},{"day":18,"subject":"ICT Written · 452","topic":"Database — ER diagram, normalization, SQL joins"},{"day":19,"subject":"ICT Written · 452/313","topic":"452: SE, Web Tech, OS, Networking · 313: number systems, digital logic, OS basics"},{"day":20,"subject":"Mock","topic":"Full NTRCA preli mock — 100 Q pattern, +1/−0.25, pass mark 40"}],"ntrca_written":[{"day":1,"subject":"452 Written","topic":"সপ্তাহ 1 · Written Day 1: Programming — definition + example হাতে লিখে practice (90 min)"},{"day":2,"subject":"452 Written","topic":"সপ্তাহ 1 · Written Day 2: Data Structures — diagram/table প্রশ্ন practice (90 min)"},{"day":3,"subject":"452 Written","topic":"সপ্তাহ 1 · Full Paper 1 — 3 ঘণ্টা timed, 100 marks, হাতে লেখা"},{"day":4,"subject":"452 Written","topic":"সপ্তাহ 2 · Written Day 1: Database — ER diagram + SQL হাতে লিখে practice (90 min)"},{"day":5,"subject":"452 Written","topic":"সপ্তাহ 2 · Written Day 2: Software Engineering + Web Technology — definition/table practice (90 min)"},{"day":6,"subject":"452 Written","topic":"সপ্তাহ 2 · Full Paper 2 — 3 ঘণ্টা timed, আগের ভুলগুলো আগে revise করে"},{"day":7,"subject":"452 Written","topic":"সপ্তাহ 3 · Written Day 1: Operating System — scheduling গণনা + definition practice (90 min)"},{"day":8,"subject":"452 Written","topic":"সপ্তাহ 3 · Written Day 2: Networking — OSI ছক + TCP/UDP table হাতে লিখে (90 min)"},{"day":9,"subject":"452 Written","topic":"সপ্তাহ 3 · Full Paper 3 — 3 ঘণ্টা timed, exam hall-এর মতো পরিবেশে"},{"day":10,"subject":"452 Written","topic":"সপ্তাহ 4 · Written Day 1: দুর্বল block revision — checklist-এ বাকি থাকা item শেষ করো (90 min)"},{"day":11,"subject":"452 Written","topic":"সপ্তাহ 4 · Written Day 2: Mixed Written — 452-এর সব block থেকে ছোট প্রশ্ন (90 min)"},{"day":12,"subject":"452 Written","topic":"সপ্তাহ 4 · Final Full Paper — 3 ঘণ্টা timed mock + নিজে marks দিয়ে যাচাই"},{"day":13,"subject":"Programming","topic":"Definition list নিজের ভাষায়: variable, function, pointer, recursion, OOP (class/inheritance/polymorphism)"},{"day":14,"subject":"Programming","topic":"Example code হাতে লেখা: loop, function, recursion (factorial / Fibonacci)"},{"day":15,"subject":"Programming","topic":"Flowchart practice: একটি program-এর flowchart এঁকে ধাপে ধাপে লেখা"},{"day":16,"subject":"Data Structures & Algorithms","topic":"Definition + example: stack, queue, linked list, tree, graph, hashing"},{"day":17,"subject":"Data Structures & Algorithms","topic":"Diagram practice: linked list ও tree traversal (inorder / preorder / postorder) এঁকে বোঝানো"},{"day":18,"subject":"Data Structures & Algorithms","topic":"Table practice: Stack vs Queue, Array vs Linked List — তুলনা-ছক হাতে লেখা"},{"day":19,"subject":"Database","topic":"Definition: DBMS, RDBMS, primary/foreign key, normalization (1NF–BCNF)"},{"day":20,"subject":"Database","topic":"ER diagram practice: একটি case (library / result system) থেকে ER diagram আঁকা"},{"day":21,"subject":"Database","topic":"SQL হাতে লেখা: SELECT with JOIN, GROUP BY, subquery — কমপক্ষে 10টি"},{"day":22,"subject":"Software Engineering","topic":"Definition: SDLC, SRS, testing, UML — example-সহ"},{"day":23,"subject":"Software Engineering","topic":"Diagram practice: waterfall model এঁকে ধাপগুলো লেখা"},{"day":24,"subject":"Software Engineering","topic":"Table practice: verification vs validation, black-box vs white-box testing"},{"day":25,"subject":"Web Technology","topic":"Definition: client–server, HTTP, HTML/CSS/JavaScript-এর ভূমিকা"},{"day":26,"subject":"Web Technology","topic":"Example হাতে লেখা: একটি HTML form + basic CSS"},{"day":27,"subject":"Web Technology","topic":"Table practice: GET vs POST, static vs dynamic website"},{"day":28,"subject":"Operating System","topic":"Definition: process, thread, deadlock, virtual memory — example-সহ"},{"day":29,"subject":"Operating System","topic":"গণনা practice: FCFS ও SJF scheduling-এর Gantt chart এঁকে average waiting time"},{"day":30,"subject":"Operating System","topic":"Table practice: process vs thread, RAM vs ROM, multiprogramming vs multitasking"},{"day":31,"subject":"Networking","topic":"Definition: LAN/WAN, IP address, DNS, TCP/UDP, router/switch"},{"day":32,"subject":"Networking","topic":"Diagram practice: OSI 7-layer ছক বুঝে হাতে লেখা (মুখস্থ নয়)"},{"day":33,"subject":"Networking","topic":"Table practice: TCP vs UDP, OSI vs TCP/IP model"},{"day":34,"subject":"Assistant Teacher (ICT) 313","topic":"Computer fundamentals: input/output device, memory, software types — definition + example খাতায় লেখা"},{"day":35,"subject":"Assistant Teacher (ICT) 313","topic":"Number system: binary / octal / hex conversion practice — কমপক্ষে 20টি"},{"day":36,"subject":"Assistant Teacher (ICT) 313","topic":"Digital logic: AND / OR / NOT / NAND gate-এর truth table এঁকে practice"},{"day":37,"subject":"Assistant Teacher (ICT) 313","topic":"OS basics + MS Office ও internet basics — short note তৈরি"},{"day":38,"subject":"Assistant Teacher (ICT) 313","topic":"313 pattern-এ 1টি full written practice (school level, সহজ ভাষায়)"}]}}
+{
+ "generated": "2026-12-09",
+ "plans": {
+  "bank": [
+   {
+    "day": 1,
+    "subject": "Pattern",
+    "topic": "Bank Preli pattern বোঝো: 100 MCQ / 1h (Bangla, English, Math, GK, ICT) → Written 200 → Viva 25 (BB AD)"
+   },
+   {
+    "day": 2,
+    "subject": "Math",
+    "topic": "Percentage, profit-loss, ratio — bank-style speed math"
+   },
+   {
+    "day": 3,
+    "subject": "Math",
+    "topic": "Time & work, simple/compound interest, averages — shortcut methods"
+   },
+   {
+    "day": 4,
+    "subject": "English",
+    "topic": "Vocabulary (synonym/antonym), idioms & phrases, error detection"
+   },
+   {
+    "day": 5,
+    "subject": "English",
+    "topic": "Comprehension + sentence correction — previous bank questions"
+   },
+   {
+    "day": 6,
+    "subject": "Bangla",
+    "topic": "ব্যাকরণ + সাহিত্য — previous bank questions থেকে"
+   },
+   {
+    "day": 7,
+    "subject": "GK & ICT",
+    "topic": "Bangladesh Bank, economy, budget, banking terms + ICT basics"
+   },
+   {
+    "day": 8,
+    "subject": "Mock",
+    "topic": "Bank preli timed set — 100 Qs pattern, -0.25 discipline"
+   },
+   {
+    "day": 9,
+    "subject": "Written",
+    "topic": "Written practice: essay, translation, written math"
+   },
+   {
+    "day": 10,
+    "subject": "Revision",
+    "topic": "Mistake log review + formula rapid revision"
+   }
+  ],
+  "general40": [
+   {
+    "day": 1,
+    "subject": "Full Mock",
+    "topic": "Full timed diagnostic — 200 Qs (BCS) / 100 Qs (non-cadre); log score"
+   },
+   {
+    "day": 2,
+    "subject": "Analysis",
+    "topic": "Weak-subject list তৈরি করো; mistake log খোলো"
+   },
+   {
+    "day": 3,
+    "subject": "Setup",
+    "topic": "Syllabus PDF download, newspaper routine, current affairs notes"
+   },
+   {
+    "day": 4,
+    "subject": "Bangla",
+    "topic": "সন্ধি, সমাস, কারক — past papers"
+   },
+   {
+    "day": 5,
+    "subject": "Bangla",
+    "topic": "বানান, বাগধারা, এক কথায় প্রকাশ"
+   },
+   {
+    "day": 6,
+    "subject": "Bangla Literature",
+    "topic": "লেখক-গ্রন্থ তালিকা, যুগ বিভাগ"
+   },
+   {
+    "day": 7,
+    "subject": "English",
+    "topic": "Tense, subject-verb agreement, right form of verbs"
+   },
+   {
+    "day": 8,
+    "subject": "English",
+    "topic": "Preposition, narration, transformation + 10 words/day"
+   },
+   {
+    "day": 9,
+    "subject": "English Literature",
+    "topic": "Authors, periods, famous quotes"
+   },
+   {
+    "day": 10,
+    "subject": "Mixed",
+    "topic": "Bangla+English timed set (60 Qs)"
+   },
+   {
+    "day": 11,
+    "subject": "Bangla",
+    "topic": "Written practice: ভাবসম্প্রসারণ, সারাংশ"
+   },
+   {
+    "day": 12,
+    "subject": "English",
+    "topic": "Written: summary, essay outline, translation"
+   },
+   {
+    "day": 13,
+    "subject": "Math",
+    "topic": "Percentage, profit-loss, ratio"
+   },
+   {
+    "day": 14,
+    "subject": "Math",
+    "topic": "Time & work, averages, interest"
+   },
+   {
+    "day": 15,
+    "subject": "Math",
+    "topic": "Algebra + geometry basics; written শুরু (Day 15 থেকে)"
+   },
+   {
+    "day": 16,
+    "subject": "Mental Ability",
+    "topic": "Series, analogy, coding, direction"
+   },
+   {
+    "day": 17,
+    "subject": "GK Bangladesh",
+    "topic": "Constitution — parts, articles, amendments"
+   },
+   {
+    "day": 18,
+    "subject": "GK Bangladesh",
+    "topic": "Liberation War, economy, institutions"
+   },
+   {
+    "day": 19,
+    "subject": "GK International",
+    "topic": "UN, treaties, organisations, current events"
+   },
+   {
+    "day": 20,
+    "subject": "Mixed",
+    "topic": "Math+GK timed set"
+   },
+   {
+    "day": 21,
+    "subject": "Revision",
+    "topic": "Week revision + mistake log review"
+   },
+   {
+    "day": 22,
+    "subject": "Science",
+    "topic": "Physics/chemistry basics (Class 6–10 board books)"
+   },
+   {
+    "day": 23,
+    "subject": "Science",
+    "topic": "Biology, everyday science"
+   },
+   {
+    "day": 24,
+    "subject": "ICT",
+    "topic": "Computer fundamentals, internet, e-governance"
+   },
+   {
+    "day": 25,
+    "subject": "Ethics",
+    "topic": "Ethics, values, good governance"
+   },
+   {
+    "day": 26,
+    "subject": "Geography",
+    "topic": "Geography, environment, disaster management"
+   },
+   {
+    "day": 27,
+    "subject": "Mixed",
+    "topic": "Science+ICT timed set"
+   },
+   {
+    "day": 28,
+    "subject": "Revision",
+    "topic": "Phase revision + weak chapters"
+   },
+   {
+    "day": 29,
+    "subject": "Mock",
+    "topic": "Full mock 1 — timed, -0.5 discipline, no blind guessing"
+   },
+   {
+    "day": 30,
+    "subject": "Analysis",
+    "topic": "Mock 1 analysis — mistake log update"
+   },
+   {
+    "day": 31,
+    "subject": "Mock",
+    "topic": "Full mock 2"
+   },
+   {
+    "day": 32,
+    "subject": "Analysis",
+    "topic": "Mock 2 analysis + weak chapter drill"
+   },
+   {
+    "day": 33,
+    "subject": "Mock",
+    "topic": "Full mock 3"
+   },
+   {
+    "day": 34,
+    "subject": "Analysis",
+    "topic": "Mock 3 analysis"
+   },
+   {
+    "day": 35,
+    "subject": "Mock",
+    "topic": "Full mock 4"
+   },
+   {
+    "day": 36,
+    "subject": "Analysis",
+    "topic": "Mock 4 analysis + skipping strategy"
+   },
+   {
+    "day": 37,
+    "subject": "Revision",
+    "topic": "Mistake log only — rapid revision"
+   },
+   {
+    "day": 38,
+    "subject": "Mock",
+    "topic": "Last full mock"
+   },
+   {
+    "day": 39,
+    "subject": "Revision",
+    "topic": "Formula / vocab / constitution rapid revision"
+   },
+   {
+    "day": 40,
+    "subject": "Exam Ready",
+    "topic": "Light revision + admit card & document check"
+   }
+  ],
+  "ntrca": [
+   {
+    "day": 1,
+    "subject": "Bangla",
+    "topic": "NTRCA syllabus দেখো — Preli 100, pass 40, -0.25; subject-wise plan"
+   },
+   {
+    "day": 2,
+    "subject": "English",
+    "topic": "Grammar basics + past NTRCA questions"
+   },
+   {
+    "day": 3,
+    "subject": "Math",
+    "topic": "Arithmetic foundations"
+   },
+   {
+    "day": 4,
+    "subject": "GK",
+    "topic": "Bangladesh + international GK"
+   },
+   {
+    "day": 5,
+    "subject": "Subject",
+    "topic": "নিজের বিষয়ের written প্রস্তুতি শুরু"
+   },
+   {
+    "day": 6,
+    "subject": "Bangla",
+    "topic": "সন্ধি + কারক-বিভক্তি — 18th pattern drill (সবচেয়ে বেশি repeat হওয়া topic)"
+   },
+   {
+    "day": 7,
+    "subject": "Bangla",
+    "topic": "সমাস + প্রকৃতি-প্রত্যয় — previous pattern practice"
+   },
+   {
+    "day": 8,
+    "subject": "Bangla",
+    "topic": "সমার্থক/বিপরীতার্থক, এক কথায় প্রকাশ, শুদ্ধ বানান, বাগধারা"
+   },
+   {
+    "day": 9,
+    "subject": "English",
+    "topic": "Right form of verbs + conditionals (If I had…, It is high time…)"
+   },
+   {
+    "day": 10,
+    "subject": "English",
+    "topic": "Voice + narration — transformation drill"
+   },
+   {
+    "day": 11,
+    "subject": "English",
+    "topic": "Preposition, synonym/antonym, idioms & phrases"
+   },
+   {
+    "day": 12,
+    "subject": "Math",
+    "topic": "Average & age problems + LCM/HCF (bells-together type)"
+   },
+   {
+    "day": 13,
+    "subject": "Math",
+    "topic": "Work & time + percentage, profit–loss, simple interest"
+   },
+   {
+    "day": 14,
+    "subject": "Math",
+    "topic": "Ratio, algebraic identities, factorisation + triangle/circle area"
+   },
+   {
+    "day": 15,
+    "subject": "GK",
+    "topic": "Liberation War + Constitution — sectors, Mujibnagar, key articles"
+   },
+   {
+    "day": 16,
+    "subject": "GK",
+    "topic": "UN agency HQs, SAARC + science/ICT (RAM/ROM, GIS, SMS)"
+   },
+   {
+    "day": 17,
+    "subject": "ICT Written · 452",
+    "topic": "Programming + Data Structures & Algorithms — 18th paper (13 Jul 2024) syllabus areas"
+   },
+   {
+    "day": 18,
+    "subject": "ICT Written · 452",
+    "topic": "Database — ER diagram, normalization, SQL joins"
+   },
+   {
+    "day": 19,
+    "subject": "ICT Written · 452",
+    "topic": "452: SE, Web Tech, OS, Networking (প্রতিটা 10 marks) — 18th paper-এর প্রশ্নগুলো লিখে practice"
+   },
+   {
+    "day": 20,
+    "subject": "Mock",
+    "topic": "Full NTRCA preli mock — 100 Q pattern, +1/−0.25, pass mark 40"
+   }
+  ],
+  "ntrca_written": [
+   {
+    "day": 1,
+    "subject": "452 Written",
+    "topic": "সপ্তাহ 1 · Written Day 1: Programming — definition + example হাতে লিখে practice (90 min)"
+   },
+   {
+    "day": 2,
+    "subject": "452 Written",
+    "topic": "সপ্তাহ 1 · Written Day 2: Data Structures — diagram/table প্রশ্ন practice (90 min)"
+   },
+   {
+    "day": 3,
+    "subject": "452 Written",
+    "topic": "সপ্তাহ 1 · Full Paper 1 — 3 ঘণ্টা timed, 100 marks, হাতে লেখা"
+   },
+   {
+    "day": 4,
+    "subject": "452 Written",
+    "topic": "সপ্তাহ 2 · Written Day 1: Database — ER diagram + SQL হাতে লিখে practice (90 min)"
+   },
+   {
+    "day": 5,
+    "subject": "452 Written",
+    "topic": "সপ্তাহ 2 · Written Day 2: Software Engineering + Web Technology — definition/table practice (90 min)"
+   },
+   {
+    "day": 6,
+    "subject": "452 Written",
+    "topic": "সপ্তাহ 2 · Full Paper 2 — 3 ঘণ্টা timed, আগের ভুলগুলো আগে revise করে"
+   },
+   {
+    "day": 7,
+    "subject": "452 Written",
+    "topic": "সপ্তাহ 3 · Written Day 1: Operating System — scheduling গণনা + definition practice (90 min)"
+   },
+   {
+    "day": 8,
+    "subject": "452 Written",
+    "topic": "সপ্তাহ 3 · Written Day 2: Networking — OSI ছক + TCP/UDP table হাতে লিখে (90 min)"
+   },
+   {
+    "day": 9,
+    "subject": "452 Written",
+    "topic": "সপ্তাহ 3 · Full Paper 3 — 3 ঘণ্টা timed, exam hall-এর মতো পরিবেশে"
+   },
+   {
+    "day": 10,
+    "subject": "452 Written",
+    "topic": "সপ্তাহ 4 · Written Day 1: দুর্বল block revision — checklist-এ বাকি থাকা item শেষ করো (90 min)"
+   },
+   {
+    "day": 11,
+    "subject": "452 Written",
+    "topic": "সপ্তাহ 4 · Written Day 2: Mixed Written — 452-এর সব block থেকে ছোট প্রশ্ন (90 min)"
+   },
+   {
+    "day": 12,
+    "subject": "452 Written",
+    "topic": "সপ্তাহ 4 · Final Full Paper — 3 ঘণ্টা timed mock + নিজে marks দিয়ে যাচাই"
+   },
+   {
+    "day": 13,
+    "subject": "Programming",
+    "topic": "Definition list নিজের ভাষায়: variable, function, pointer, recursion, OOP (class/inheritance/polymorphism)"
+   },
+   {
+    "day": 14,
+    "subject": "Programming",
+    "topic": "Example code হাতে লেখা: loop, function, recursion (factorial / Fibonacci)"
+   },
+   {
+    "day": 15,
+    "subject": "Programming",
+    "topic": "Flowchart practice: একটি program-এর flowchart এঁকে ধাপে ধাপে লেখা"
+   },
+   {
+    "day": 16,
+    "subject": "Data Structures & Algorithms",
+    "topic": "Definition + example: stack, queue, linked list, tree, graph, hashing"
+   },
+   {
+    "day": 17,
+    "subject": "Data Structures & Algorithms",
+    "topic": "Diagram practice: linked list ও tree traversal (inorder / preorder / postorder) এঁকে বোঝানো"
+   },
+   {
+    "day": 18,
+    "subject": "Data Structures & Algorithms",
+    "topic": "Table practice: Stack vs Queue, Array vs Linked List — তুলনা-ছক হাতে লেখা"
+   },
+   {
+    "day": 19,
+    "subject": "Database",
+    "topic": "Definition: DBMS, RDBMS, primary/foreign key, normalization (1NF–BCNF)"
+   },
+   {
+    "day": 20,
+    "subject": "Database",
+    "topic": "ER diagram practice: একটি case (library / result system) থেকে ER diagram আঁকা"
+   },
+   {
+    "day": 21,
+    "subject": "Database",
+    "topic": "SQL হাতে লেখা: SELECT with JOIN, GROUP BY, subquery — কমপক্ষে 10টি"
+   },
+   {
+    "day": 22,
+    "subject": "Software Engineering",
+    "topic": "Definition: SDLC, SRS, testing, UML — example-সহ"
+   },
+   {
+    "day": 23,
+    "subject": "Software Engineering",
+    "topic": "Diagram practice: waterfall model এঁকে ধাপগুলো লেখা"
+   },
+   {
+    "day": 24,
+    "subject": "Software Engineering",
+    "topic": "Table practice: verification vs validation, black-box vs white-box testing"
+   },
+   {
+    "day": 25,
+    "subject": "Web Technology",
+    "topic": "Definition: client–server, HTTP, HTML/CSS/JavaScript-এর ভূমিকা"
+   },
+   {
+    "day": 26,
+    "subject": "Web Technology",
+    "topic": "Example হাতে লেখা: একটি HTML form + basic CSS"
+   },
+   {
+    "day": 27,
+    "subject": "Web Technology",
+    "topic": "Table practice: GET vs POST, static vs dynamic website"
+   },
+   {
+    "day": 28,
+    "subject": "Operating System",
+    "topic": "Definition: process, thread, deadlock, virtual memory — example-সহ"
+   },
+   {
+    "day": 29,
+    "subject": "Operating System",
+    "topic": "গণনা practice: FCFS ও SJF scheduling-এর Gantt chart এঁকে average waiting time"
+   },
+   {
+    "day": 30,
+    "subject": "Operating System",
+    "topic": "Table practice: process vs thread, RAM vs ROM, multiprogramming vs multitasking"
+   },
+   {
+    "day": 31,
+    "subject": "Networking",
+    "topic": "Definition: LAN/WAN, IP address, DNS, TCP/UDP, router/switch"
+   },
+   {
+    "day": 32,
+    "subject": "Networking",
+    "topic": "Diagram practice: OSI 7-layer ছক বুঝে হাতে লেখা (মুখস্থ নয়)"
+   },
+   {
+    "day": 33,
+    "subject": "Networking",
+    "topic": "Table practice: TCP vs UDP, OSI vs TCP/IP model"
+   },
+   {
+    "day": 34,
+    "subject": "452 Written",
+    "topic": "Full Paper practice — 18th paper (13 Jul 2024), 3 ঘণ্টা timed, হাতে লেখা"
+   },
+   {
+    "day": 35,
+    "subject": "452 Written",
+    "topic": "Revision — Programming + DSA (60-এর 40 marks): দুর্বল topic-গুলো আবার লিখে practice"
+   },
+   {
+    "day": 36,
+    "subject": "452 Written",
+    "topic": "Revision — Database + Networking: ER diagram, normalisation, IPv4 vs IPv6, congestion control"
+   },
+   {
+    "day": 37,
+    "subject": "452 Written",
+    "topic": "Full Paper practice — 16th paper, 3 ঘণ্টা timed, নিজে marks দিয়ে যাচাই"
+   },
+   {
+    "day": 38,
+    "subject": "452 Written",
+    "topic": "Final revision — 7 block-এর short notes একসাথে পড়া + exam-day strategy (দুই ভাগের প্রশ্ন, সময় ভাগ করে লেখা)"
+   }
+  ]
+ }
+}
