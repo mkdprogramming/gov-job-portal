@@ -483,10 +483,10 @@
     {
       "applyUrl": "https://www.cou.ac.bd",
       "category": "gov",
-      "circularPdfUrl": "https://www.cou.ac.bd",
+      "circularPdfUrl": "https://cou.ac.bd/public/upload/career/20261210_1796929749.pdf",
       "deadline": "2026-12-31",
-      "eligibility": "Lecturer, Dept of ICT (1 permanent + 1 temporary against study leave). Qualification/experience per Comilla University rules on cou.ac.bd (aggregator summary; circular signed 10 Dec 2026, published 11 Dec, 30 posts in 24 categories). Apply in prescribed form by post/direct to Registrar, Comilla University, Kotbari, Cumilla by 31 Dec 2026. Prior applicants under earlier memos need not re-apply (aggregator). Verify on cou.ac.bd before paying.",
-      "fee": "Verify on cou.ac.bd (fee/sets not in aggregator summary)",
+      "eligibility": "Lecturer, Dept of ICT (1 permanent + 1 temporary against study leave). Aggregator summary of official circular (memo dated 10 Dec 2026, official PDF on cou.ac.bd): 4-year Honours + Master's in relevant subject; SSC and HSC both 1st division or GPA min 4.00 each; CGPA min 3.50/4.00 in BOTH Bachelor's and Master's. Apply in prescribed form (cou.ac.bd), 10 sets, by post/direct to Registrar, Comilla University, Kotbari, Cumilla by 31 Dec 2026, 9 AM-5 PM office hours. Prior applicants under earlier memos need not re-apply.",
+      "fee": "Tk 200 — Janata Bank draft/pay order in favour of Registrar, Comilla University (Janata Bank, Comilla University branch) per aggregator summary; verify in official PDF before paying",
       "grade": "9",
       "id": 35,
       "org": "Comilla University, Kotbari, Cumilla",
@@ -494,15 +494,15 @@
       "salary": "Tk 44,000–105,900",
       "status": "open",
       "title": "Lecturer (ICT)",
-      "verdict": "⚠ Unconfirmed — Grade 9 ICT lecturer, 2 posts, deadline 31 Dec. University lecturer rules often need 1st class/CGPA 3.50 in both Honours and Master's — Honours is 2nd class, so check official criteria on cou.ac.bd before any draft. Aggregator-sourced."
+      "verdict": "✗ Likely NOT eligible — aggregator criteria need CGPA 3.50+ in BOTH Honours and Master's plus SSC/HSC GPA 4.00+ each; Honours is 2nd class (check exact CGPA/SSC/HSC before deciding). Do not pay draft until official PDF confirms."
     },
     {
       "applyUrl": "https://www.cou.ac.bd",
       "category": "gov",
-      "circularPdfUrl": "https://www.cou.ac.bd",
+      "circularPdfUrl": "https://cou.ac.bd/public/upload/career/20261210_1796929694.pdf",
       "deadline": "2026-12-31",
-      "eligibility": "Section Officer, Administration. Qualification/experience per Comilla University rules on cou.ac.bd (same 10/11 Dec 2026 circular, 30 posts total). Apply in prescribed form by post/direct to Registrar, Comilla University, Kotbari, Cumilla by 31 Dec 2026. Verify on cou.ac.bd before paying.",
-      "fee": "Verify on cou.ac.bd (fee/sets not in aggregator summary)",
+      "eligibility": "Section Officer, Administration. Aggregator summary of official circular (memo dated 10 Dec 2026, official PDF on cou.ac.bd): Master's degree (any subject), minimum 2nd division/class or equivalent GPA/CGPA at ALL stages, computer skills, age max 32. Apply in prescribed form (cou.ac.bd), 10 sets, by post/direct to Registrar, Comilla University, Kotbari, Cumilla by 31 Dec 2026, 9 AM-5 PM office hours. Prior applicants under earlier memos need not re-apply.",
+      "fee": "Tk 200 — Janata Bank draft/pay order in favour of Registrar, Comilla University (Janata Bank, Comilla University branch) per aggregator summary; verify in official PDF before paying",
       "grade": "9",
       "id": 36,
       "org": "Comilla University, Kotbari, Cumilla",
@@ -510,7 +510,7 @@
       "salary": "Tk 44,000–105,900",
       "status": "open",
       "title": "Section Officer",
-      "verdict": "⚠ Unconfirmed — general Grade 9 post, deadline 31 Dec; subject/class/age criteria not verified from official circular yet. Check cou.ac.bd before any draft. Aggregator-sourced. Location: Cumilla."
+      "verdict": "✓ Likely eligible — 1st-class Master of ICT + 2nd-class Honours fits any-subject Master's rule, age 30; SSC/HSC must also be min 2nd division (check certificates). Aggregator-sourced criteria — verify official PDF on cou.ac.bd before Tk 200 draft. Location: Cumilla."
     },
     {
       "applyUrl": "https://www.rub.ac.bd",
@@ -527,6 +527,38 @@
       "status": "open",
       "title": "Lecturer (General Education — Computer Science and Engineering)",
       "verdict": "✗ Likely NOT eligible — aggregator criteria need CSE Honours+Master's from a public university with CGPA 3.50+ in both; Honours is 2nd class and subject is Software Engineering/IT. Verify on rub.ac.bd before deciding; do not pay draft on aggregator info."
+    },
+    {
+      "applyUrl": "https://www.cou.ac.bd",
+      "category": "gov",
+      "circularPdfUrl": "https://cou.ac.bd/public/upload/career/20261210_1796929694.pdf",
+      "deadline": "2026-12-31",
+      "eligibility": "Estate Officer, Administration. Same Comilla University circular (memo dated 10 Dec 2026, official PDF on cou.ac.bd; aggregator summary): Master's degree (any subject), minimum 2nd division/class or equivalent GPA/CGPA at ALL stages, computer skills, age max 32. Apply in prescribed form (cou.ac.bd), 10 sets, by post/direct to Registrar, Comilla University, Kotbari, Cumilla by 31 Dec 2026, 9 AM-5 PM office hours. Prior applicants under earlier memos need not re-apply.",
+      "fee": "Tk 200 — Janata Bank draft/pay order in favour of Registrar, Comilla University (Janata Bank, Comilla University branch) per aggregator summary; verify in official PDF before paying",
+      "grade": "9",
+      "id": 38,
+      "org": "Comilla University, Kotbari, Cumilla",
+      "posts": 1,
+      "salary": "Tk 44,000–105,900",
+      "status": "open",
+      "title": "Estate Officer",
+      "verdict": "✓ Likely eligible — 1st-class Master of ICT + 2nd-class Honours fits any-subject Master's rule, age 30; SSC/HSC must also be min 2nd division (check certificates). Newly added 13 Dec check — was missing from portal. Aggregator-sourced criteria — verify official PDF on cou.ac.bd before Tk 200 draft. Location: Cumilla."
+    },
+    {
+      "applyUrl": "https://www.cou.ac.bd",
+      "category": "gov",
+      "circularPdfUrl": "https://cou.ac.bd/public/upload/career/20261210_1796929694.pdf",
+      "deadline": "2026-12-31",
+      "eligibility": "Development Officer / Procurement Officer, Administration. Same Comilla University circular (memo dated 10 Dec 2026, official PDF on cou.ac.bd; aggregator summary): Master's degree (any subject), minimum 2nd division/class or equivalent GPA/CGPA at ALL stages, computer skills, age max 32; preference may be given for govt project implementation/procurement and supply-chain experience. Apply in prescribed form (cou.ac.bd), 10 sets, by post/direct to Registrar, Comilla University, Kotbari, Cumilla by 31 Dec 2026, 9 AM-5 PM office hours. Prior applicants under earlier memos need not re-apply.",
+      "fee": "Tk 200 — Janata Bank draft/pay order in favour of Registrar, Comilla University (Janata Bank, Comilla University branch) per aggregator summary; verify in official PDF before paying",
+      "grade": "9",
+      "id": 39,
+      "org": "Comilla University, Kotbari, Cumilla",
+      "posts": 1,
+      "salary": "Tk 44,000–105,900",
+      "status": "open",
+      "title": "Development Officer / Procurement Officer",
+      "verdict": "✓ Likely eligible — 1st-class Master of ICT + 2nd-class Honours fits any-subject Master's rule, age 30; procurement/project experience is only a preference, not a requirement (per aggregator); SSC/HSC must also be min 2nd division. Newly added 13 Dec check — was missing from portal. Verify official PDF on cou.ac.bd before Tk 200 draft. Location: Cumilla."
     }
   ],
   "generated": "2026-12-13",
