@@ -943,9 +943,25 @@
       "status": "open",
       "title": "Assistant Professor/Lecturer and Lecturer (Political Science)",
       "verdict": "Not eligible on subject - Political Science department post; BSc Software Engineering/IT + Master of ICT does not fit. Verified official notice 07/2026. Do NOT pay Tk 1,500."
+    },
+    {
+      "applyUrl": "https://bu.ac.bd/notice/20261215-1797588864-6b250780a3b08",
+      "category": "gov",
+      "circularPdfUrl": "https://bu.ac.bd/notice/20261215-1797588864-6b250780a3b08",
+      "deadline": "2027-01-03",
+      "eligibility": "4-year Honours + Master's in the relevant department/subject (CSE for this post); CGPA minimum 3.50/4.00 in BOTH Honours and Master's (Science faculty rule); MPhil/PhD is only an additional qualification, no relaxation. No SSC/HSC minimum stated for general Lecturer/CSE posts. Apply in prescribed form (bu.ac.bd), 8 sets by post/direct to Registrar, University of Barishal, Karnakathi, Barishal Sadar, Barishal-8254 by 3 Jan 2027. Circular dated 15 Dec 2026; verified official PDF embedded in bu.ac.bd notice (published 15-12-2026).",
+      "fee": "Tk 200 - non-refundable Sonali Bank pay order/bank draft in favour of Registrar, University of Barishal (official circular; form Tk 50 if collected from Dispatch Branch)",
+      "grade": "9",
+      "id": 64,
+      "org": "University of Barishal, Karnakathi, Barishal Sadar, Barishal-8254",
+      "posts": 3,
+      "salary": "Tk 44,000-105,100 (Grade 9, National Pay Scale 2026, as printed in official circular)",
+      "status": "open",
+      "title": "Lecturer (Computer Science and Engineering)",
+      "verdict": "Likely NOT eligible - relevant-subject (CSE) Honours + Master's with CGPA 3.50+ in BOTH required; Honours is 2nd class (exact CGPA not on record), exact certificate title (Software Engineering vs IT) unresolved, and Master's is ICT, not CSE. Do NOT pay Tk 200 draft. Location: Barishal."
     }
   ],
-  "generated": "2026-12-16",
+  "generated": "2026-12-21",
   "note_fee": "NSI posts: fee is Tk 223 (Tk 200 + Tk 23 Teletalk charge) by Teletalk prepaid SMS to 16222 within 72 hours of submitting.",
   "source": "mkd-gov-portal (fullstack artifact) — circulars as listed 2026-12-06. Dismissed duplicate rows removed. Always confirm eligibility, fee and deadline in the official circular PDF before applying."
 }
