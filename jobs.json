@@ -1407,9 +1407,25 @@
       "posts": 2,
       "eligibility": "Physical Education Master's or 4-year Honours (at least 2nd class/CGPA); physical fitness: height min 5'-6\", chest min 32\", weight min 110 lbs. BPSC Non-Cadre Combined Circular (124-156)/2026, memo 80.00.0000.000.301.73.020(005).26-409 dated 20 Dec 2026, verified from official PDF linked from bpsc.gov.bd. Apply online (BPSC Form-5A) 30 Dec 2026, 12:00 noon – 20 Jan 2027, 6:00 PM; separate fee per post; age max 32 on 01/12/2026 unless stated.",
       "verdict": "✗ Not eligible — Physical Education subject required."
+    },
+    {
+      "applyUrl": "https://rnpl.teletalk.com.bd/",
+      "category": "gov",
+      "circularPdfUrl": "https://www.rnpl.com.bd/media/career/Career_9aMYtTi.jpg",
+      "deadline": "2027-01-13",
+      "fee": "Tk 200 - SMS from any Teletalk mobile (non-refundable; procedure on Teletalk portal)",
+      "grade": "Company Grade-08",
+      "salary": "Basic Tk 52,000 + house rent 55% of basic, project allowance 20% (site), transport Tk 3,500, medical 10% of basic",
+      "status": "open",
+      "id": 93,
+      "org": "RNPL - RPCL-NORINCO Intl Power Limited (joint venture of state-owned RPCL and NORINCO Intl, China), Kalapara, Patuakhali",
+      "title": "Assistant Engineer (ICT)",
+      "posts": 1,
+      "eligibility": "At least Graduate in CSE/IT/ECE/ETE/CS from a recognised university/institution; no 3rd division/class at any stage; grading-system candidates need CGPA min 2.50/4.00 (GPA/CGPA 3.0/5.0); knowledge in ICT/MIS areas; no years-of-experience requirement stated; age max 32 on 13/01/2027. Apply online 14 Dec 2026 10:00 AM - 13 Jan 2027 5:00 PM via rnpl.teletalk.com.bd. Circular memo RNPL/1320/2026/2755 dated 10 Dec 2026 (7 posts/7 categories); verified from official circular image linked from rnpl.com.bd/career on 22 Dec 2026 (Teletalk portal itself returned 504/empty response that check). Posting: Project Site Office, Kalapara, Patuakhali; contractual, initially 2 years, extendable.",
+      "verdict": "Unconfirmed - IT IS listed in the subject list, but exact bachelor certificate title (Software Engineering vs IT) is unresolved and Software Engineering is not listed; Honours CGPA must also be at least 2.50/4.00 (exact CGPA not on record). Do NOT pay Tk 200 until certificate title and CGPA are confirmed. Location: Kalapara, Patuakhali; contractual post."
     }
   ],
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "note_fee": "NSI posts: fee is Tk 223 (Tk 200 + Tk 23 Teletalk charge) by Teletalk prepaid SMS to 16222 within 72 hours of submitting.",
   "source": "mkd-gov-portal (fullstack artifact) — circulars as listed 2026-12-06. Dismissed duplicate rows removed. Always confirm eligibility, fee and deadline in the official circular PDF before applying."
 }
