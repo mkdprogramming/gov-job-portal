@@ -1439,9 +1439,25 @@
       "status": "open",
       "title": "Specialist - Network & IT Operations & Business Systems",
       "verdict": "Private IT lead - network/IT operations, Windows Server/AD/Microsoft 365, POS support and IT asset management match his Senior IT Administrator experience; stated experience band is 3-6 years (he has 6+ years). No deadline/salary in the post - apply soon by email himself if interested; Muse has not applied."
+    },
+    {
+      "applyUrl": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38725",
+      "category": "private",
+      "circularPdfUrl": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38725",
+      "deadline": "2027-01-01",
+      "eligibility": "UNDP Bangladesh ISPAT project, Dhaka; short-term National PSA (NPSA-7), 5-month contract, posted 21 Dec 2026, closing 1 Jan 2027. Bachelor's in CSE/Software Engineering/IT/ICT or closely relevant field given due consideration; minimum 4 years' relevant experience with a Bachelor's (digitalization/automation, network administration/operations, web design, hardware/software technical support or cloud ERP). Required: demonstrated software testing/QA experience (test cases, defect recording, UAT coordination). Desired: UN/government IT experience, D-Nothi/e-governance integration, training/helpdesk. Fluency in English and Bangla required. Salary not stated in listing. Link-out only - Muse has not applied.",
+      "fee": "No fee (UNDP does not charge at any recruitment stage)",
+      "grade": "Private (UNDP NPSA-7, short term)",
+      "id": 95,
+      "org": "UNDP Bangladesh - ISPAT project (NGO Affairs Bureau online solution), Dhaka",
+      "posts": 1,
+      "salary": "Not stated in listing",
+      "status": "open",
+      "title": "Project Associate (IT) - Short term",
+      "verdict": "Private/non-gov IT lead - network administration, technical support/helpdesk and IT infrastructure match his Senior IT Administrator experience (6+ years vs 4 required with Bachelor's); Software Engineering/IT/ICT degrees are named in the listing. Gaps to check himself: software testing/QA/UAT evidence and any D-Nothi/government-platform experience (desired, not all required). Short-term 5-month contract, not a permanent post - apply himself via the official UNDP portal by 1 Jan 2027 if interested; Muse has not applied."
     }
   ],
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "note_fee": "NSI posts: fee is Tk 223 (Tk 200 + Tk 23 Teletalk charge) by Teletalk prepaid SMS to 16222 within 72 hours of submitting.",
   "source": "mkd-gov-portal (fullstack artifact) — circulars as listed 2026-12-06. Dismissed duplicate rows removed. Always confirm eligibility, fee and deadline in the official circular PDF before applying."
 }
