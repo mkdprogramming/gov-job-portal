@@ -12,7 +12,7 @@
    "org": "NSI — Prime Minister's Office (NDR)",
    "posts": 158,
    "salary": "Tk 44,000–105,900",
-   "status": "open",
+   "status": "closed",
    "title": "Assistant Director (সহকারী পরিচালক)",
    "verdict": "✓ Eligible — 4-year Honours 2nd class is enough, age 30 (limit 18–32). Main target."
   },
@@ -28,7 +28,7 @@
    "org": "NSI — Prime Minister's Office (NDR)",
    "posts": 1,
    "salary": "Tk 44,000–105,900",
-   "status": "open",
+   "status": "closed",
    "title": "Assistant Programmer",
    "verdict": "⚠ Subject mismatch — circular lists CS / CSE / EEE / ICT only; Software Engineering / IT not listed. Do NOT pay Tk 223 until equivalence is confirmed. (Main target remains Assistant Director, 158 posts.)"
   },
@@ -44,7 +44,7 @@
    "org": "NSI — Prime Minister's Office (NDR)",
    "posts": 1,
    "salary": "Tk 44,000–105,900",
-   "status": "open",
+   "status": "closed",
    "title": "Telephone Engineer",
    "verdict": "✗ Not eligible — Telecommunication / EEE degree required."
   },
@@ -220,7 +220,7 @@
    "org": "BEPZA — Bangladesh Export Processing Zones Authority",
    "posts": 3,
    "salary": "Tk 44,000–105,900",
-   "status": "open",
+   "status": "closed",
    "title": "Security Officer",
    "verdict": "✗ Not eligible — only for retired armed forces officers."
   },
@@ -369,11 +369,11 @@
    "verdict": "✗ Not eligible — Economics / Law / Statistics / Commerce faculty subject required; an ICT degree alone does not fit — IT/computer skill is only an extra skill requirement for this post, not a qualifying degree subject. Subject list verified in the official circular PDF (CCB20261209.pdf, ref 26.12.0000.104.11.020.26-498, dated 09 Dec 2026)."
   },
   {
-   "applyUrl": "https://www.sau.edu.bd",
+   "applyUrl": "https://www.sau.edu.bd/home/jobs/2",
    "category": "gov",
-   "circularPdfUrl": "https://www.sau.edu.bd",
+   "circularPdfUrl": "https://www.sau.edu.bd/uploads/pdf/job/2026-12-10_6b1a344806649.pdf",
    "deadline": "2026-12-27",
-   "eligibility": "BSc Engineering / 4-year Honours in CSE or Information Technology, minimum 2nd class/division at all stages; MySQL/PHP experience (aggregator summary of circular memo SAU/Regi./Recruitment (KK)/2026(01)-841 dated 03 Dec 2026; age max 32, counted 03 Nov 2026 per 08 Dec correction). Apply by post/courier/in person to Registrar, SAU, Dhaka-1207 — 7 sets, by 27 Dec 2026, 5:00 PM. Verify on sau.edu.bd before paying.",
+   "eligibility": "Verified official SAU qualification PDF (memo SAU/Regi./Recruitment(KK)/2026(01)-841 dated 03 Dec 2026, checked 26 Dec 2026): at all stages minimum 2nd division/class/equivalent GPA/CGPA, with BSc Engineering / 4-year Honours in CSE / Information Technology / Software Engineering / ECE / Telecommunication / EEE / Applied Physics and Electronics, OR MSc with 3-year Honours in CS/IT/Software/ECE/Applied Physics and Electronics; MySQL/PHP programming experience, Linux/Windows NT preference. Age max 32 on 03 Nov 2026 (08 Dec correction). 7 sets incl. original by registered post/courier/in person to Registrar, SAU, Dhaka-1207 by 27 Dec 2026, 5:00 PM.",
    "fee": "Tk 500 — bank draft/pay order (Agrani Bank, SAU branch) in favour of Registrar, SAU",
    "grade": "9",
    "id": 28,
@@ -382,14 +382,14 @@
    "salary": "Tk 44,000–105,900",
    "status": "open",
    "title": "Assistant Programmer",
-   "verdict": "✓ Likely eligible — 'Information Technology' IS listed for this post (unlike NSI/BPC), 2nd-class Honours fits, age 30. If certificate title is Software Engineering, confirm equivalence with SAU first. Aggregator-sourced — check official circular on sau.edu.bd before Tk 500 draft."
+   "verdict": "Eligible on subject list - Software Engineering AND Information Technology are both explicitly listed in the official SAU qualification PDF, so the certificate-title question does not block this post. Still needs minimum 2nd division/class at ALL stages (SSC/HSC confirmation pending) and MySQL/PHP experience. Deadline 27 Dec 2026 5:00 PM - decide fast; do not draft until all-stages results are confirmed."
   },
   {
-   "applyUrl": "https://www.sau.edu.bd",
+   "applyUrl": "https://www.sau.edu.bd/home/jobs/2",
    "category": "gov",
-   "circularPdfUrl": "https://www.sau.edu.bd",
+   "circularPdfUrl": "https://www.sau.edu.bd/uploads/pdf/job/2026-12-10_6b1a344806649.pdf",
    "deadline": "2026-12-27",
-   "eligibility": "Bachelor's or Master's with minimum 2nd class/division at all stages (one aggregator: agricultural-university Bachelor's OR other-university Master's); age max 32, counted 03 Nov 2026 per 08 Dec correction. Apply by post/courier/in person to Registrar, SAU, Dhaka-1207 — 7 sets, by 27 Dec 2026, 5:00 PM. Same circular as Assistant Programmer (memo ...-841, 03 Dec 2026).",
+   "eligibility": "Verified official SAU qualification PDF (memo ...-841 dated 03 Dec 2026, checked 26 Dec 2026): at all stages 2nd division/class/equivalent GPA/CGPA, with bachelor's from an agricultural university OR master's from any other recognized university (no subject named). Age max 32 on 03 Nov 2026. 7 sets incl. original to Registrar, SAU, Dhaka-1207 by 27 Dec 2026, 5:00 PM.",
    "fee": "Tk 500 — bank draft/pay order (Agrani Bank, SAU branch) in favour of Registrar, SAU",
    "grade": "9",
    "id": 29,
@@ -398,7 +398,7 @@
    "salary": "Tk 44,000–105,900",
    "status": "open",
    "title": "Section Officer",
-   "verdict": "✓ Likely eligible — 1st-class Master of ICT + 2nd-class Honours fits either version of the rule, age 30. Aggregator-sourced — check official circular on sau.edu.bd before Tk 500 draft."
+   "verdict": "Fits on degree route - 1st-class Master of ICT from a non-agricultural university fits the master's route; all-stages minimum 2nd division/class still needs SSC/HSC confirmation. Deadline 27 Dec 2026 5:00 PM."
   },
   {
    "applyUrl": "https://www.rub.ac.bd",
@@ -412,7 +412,7 @@
    "org": "Rabindra University, Bangladesh — Shahjadpur, Sirajganj",
    "posts": 4,
    "salary": "Tk 44,000–105,900",
-   "status": "open",
+   "status": "closed",
    "title": "Section Officer",
    "verdict": "✓ Likely eligible — any-subject 4-year Honours 2nd class + 1st-class Master's, age 30; 4 posts. Fee conflict in aggregators (700 vs 750) — verify official circular on rub.ac.bd before draft. Location: Sirajganj."
   },
@@ -524,7 +524,7 @@
    "org": "Rabindra University, Bangladesh — Shahjadpur, Sirajganj",
    "posts": 1,
    "salary": "Tk 44,000–105,900",
-   "status": "open",
+   "status": "closed",
    "title": "Lecturer (General Education — Computer Science and Engineering)",
    "verdict": "✗ Likely NOT eligible — aggregator criteria need CSE Honours+Master's from a public university with CGPA 3.50+ in both; Honours is 2nd class and subject is Software Engineering/IT. Verify on rub.ac.bd before deciding; do not pay draft on aggregator info."
   },
@@ -924,7 +924,7 @@
    "org": "Rajshahi University, Rajshahi",
    "posts": 11,
    "salary": "Tk 44,000-105,900 (National Pay Scale 2026)",
-   "status": "open",
+   "status": "closed",
    "title": "Lecturer (Agronomy and Agricultural Extension - agriculture subjects)",
    "verdict": "Not eligible - BScAg + relevant agriculture Master's with CGPA 3.50+ in both required. Verified official revised notice 08/2026. Do NOT pay Tk 1,500."
   },
@@ -1500,7 +1500,7 @@
    "org": "Omera Petroleum Limited, Head Office, Dhaka",
    "posts": 1,
    "salary": "Negotiable (per LinkedIn post)",
-   "status": "open",
+   "status": "closed",
    "title": "Executive / Sr. Executive - IT Support",
    "verdict": "Private IT lead, deadline TODAY 24 Dec 2026 - networking, IT asset register, helpdesk and vendor work match his Senior IT Administrator experience (6+ years, within/above the 3-6 year band); related-discipline wording covers IT/Software Engineering. Title is Executive/Sr. Executive, below his current Senior IT Administrator level - salary is negotiable, so check level/pay fit before sending. Apply himself by email today if interested; Muse has not applied."
   },
@@ -1583,9 +1583,41 @@
    "status": "open",
    "title": "Executive / Sr. Executive - IT Infrastructure & Network Administration",
    "verdict": "Private IT lead - network/firewall/VPN, IT asset inventory and infrastructure work match his Senior IT Administrator experience (6+ years, within 5-7 year band); Information Technology degree subject is named in listing. Check CCNA/Fortinet certification evidence before applying; title is Executive/Sr. Executive, so check level/pay fit. Apply himself via Bdjobs by 15 Jan 2027 if interested; Muse has not applied."
+  },
+  {
+   "applyUrl": "https://www.sau.edu.bd/home/jobs/2",
+   "category": "gov",
+   "circularPdfUrl": "https://www.sau.edu.bd/uploads/pdf/job/2026-12-23_6b2b59273aa65.pdf",
+   "deadline": "2027-01-14",
+   "eligibility": "Verified official SAU circular + qualification PDFs (memo SAU/Regi./Recruitment(KK)/2026(01)-887 dated 21 Dec 2026, checked 26 Dec 2026): at all stages 2nd division/class/equivalent GPA/CGPA, with bachelor's from an agricultural university OR master's from any other recognized university; computer proficiency incl. Microsoft Office. Age max 32 on 21 Dec 2026. 7 sets incl. original by registered post/courier/in person to Registrar, SAU, Dhaka-1207 by 14 Jan 2027, 5:00 PM.",
+   "fee": "Tk 500 - non-refundable bank draft/pay order (Agrani Bank PLC, SAU branch) in favour of Registrar, Sher-e-Bangla Agricultural University",
+   "grade": "9",
+   "id": 104,
+   "org": "SAU - Sher-e-Bangla Agricultural University, Dhaka",
+   "posts": 1,
+   "salary": "Tk 44,000-105,900",
+   "status": "open",
+   "title": "Liaison Officer",
+   "verdict": "New Grade 9 post found 26 Dec check. Fits on degree route - 1st-class Master of ICT fits the other-university master's route and MS Office/computer proficiency fits; all-stages minimum 2nd division/class needs SSC/HSC confirmation before Tk 500 draft. Same circular also has Controller of Examinations (Grade 3) and Additional Director (Grade 4) - senior service posts, not a fit."
+  },
+  {
+   "applyUrl": "https://www.sau.edu.bd/home/jobs/2",
+   "category": "gov",
+   "circularPdfUrl": "https://www.sau.edu.bd/uploads/pdf/job/2026-12-10_6b1a344806649.pdf",
+   "deadline": "2026-12-27",
+   "eligibility": "Verified official SAU qualification PDF (memo ...-841 dated 03 Dec 2026): bachelor's in engineering/equivalent; civil construction/design, sanitary/water/gas, electrical preservation experience preferred. Age max 32 on 03 Nov 2026; 7 sets to Registrar by 27 Dec 2026, 5:00 PM.",
+   "fee": "Tk 500 - bank draft/pay order (Agrani Bank PLC, SAU branch) in favour of Registrar, SAU",
+   "grade": "9",
+   "id": 105,
+   "org": "SAU - Sher-e-Bangla Agricultural University, Dhaka",
+   "posts": 1,
+   "salary": "Tk 44,000-105,900",
+   "status": "open",
+   "title": "Assistant Engineer (Civil)",
+   "verdict": "Not eligible - civil engineering background/preference; IT/Software Engineering does not fit. Do not pay draft."
   }
  ],
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "note_fee": "NSI posts: fee is Tk 223 (Tk 200 + Tk 23 Teletalk charge) by Teletalk prepaid SMS to 16222 within 72 hours of submitting.",
  "source": "mkd-gov-portal (fullstack artifact) — circulars as listed 2026-12-06. Dismissed duplicate rows removed. Always confirm eligibility, fee and deadline in the official circular PDF before applying."
 }
