@@ -1711,9 +1711,25 @@
    "status": "open",
    "title": "Lecturer / Instructor (Japanese Language) - UNVERIFIED lead",
    "verdict": "Unverified lead, screened out on subject - Japanese Language post per aggregator; no Japanese degree on record. No fee/eligibility verdict until official circular is read."
+  },
+  {
+   "applyUrl": "https://www.linkedin.com/jobs/view/assistant-manager-network-cybersecurity-team-at-nextjobz-4503831286",
+   "category": "private",
+   "circularPdfUrl": "https://www.linkedin.com/jobs/view/assistant-manager-network-cybersecurity-team-at-nextjobz-4503831286",
+   "deadline": "2027-01-03",
+   "eligibility": "Tech Valley Solutions Ltd. (TVSL), Dhaka, full-time Assistant Manager - Network & Cybersecurity Team, 1 vacancy, listing published 23 Dec 2026 via nextjobz/LinkedIn (Job ID IJOB202688235), last date 3 Jan 2027 per listing. Experience 5-7 years leading network/cybersecurity operations: enterprise routers/switches/wireless, NGFW/VPN/endpoint security, vendor/TAC coordination, pre-sales solution design, 24/7 SLA support. BSc in EEE/CSE/Information Technology per job.com.bd version of same listing; Cisco CCNP (Enterprise/Security) / Fortinet NSE 4/5/7 strongly preferred. Salary negotiable per listing versions. Link-out only - Muse has not applied.",
+   "fee": "No fee stated (private job)",
+   "grade": "Private",
+   "id": 112,
+   "org": "Tech Valley Solutions Ltd. (TVSL), Dhaka",
+   "posts": 1,
+   "salary": "Negotiable (per listing)",
+   "status": "open",
+   "title": "Assistant Manager - Network & Cybersecurity Team",
+   "verdict": "Private IT lead found 28 Dec check - good level match: 5-7 year band fits 6+ years, IT degree subject named in listing version, network/firewall/VPN work matches. Gaps to check: CCNP/Fortinet NSE preferred (strongly), pre-sales/BoM and 24/7 client SLA load. Deadline 3 Jan 2027 - apply himself via listing if interested; Muse has not applied."
   }
  ],
- "generated": "2026-12-26",
+ "generated": "2026-12-28",
  "note_fee": "NSI posts: fee is Tk 223 (Tk 200 + Tk 23 Teletalk charge) by Teletalk prepaid SMS to 16222 within 72 hours of submitting.",
  "source": "mkd-gov-portal (fullstack artifact) — circulars as listed 2026-12-06. Dismissed duplicate rows removed. Always confirm eligibility, fee and deadline in the official circular PDF before applying."
 }
